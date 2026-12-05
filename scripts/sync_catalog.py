@@ -442,10 +442,14 @@ def resolve_via_libtorrent(candidates: list[dict[str, Any]]) -> dict[str, dict[s
 def strip_noise_for_cover_search(raw_title: str) -> str:
     s = raw_title.strip()
     if s.lower().endswith(".apk"):
-        # e.g. com.owlchemylabs.jobsimulator.apk -> jobsimulator
+        # e.g. xyz.skybox.player.ovr.apk -> "skybox player"
         stem = s[:-4]
         if "." in stem:
-            s = stem.split(".")[-1]
+            generic = {"com", "org", "net", "xyz", "cn", "io", "de", "uk", "ru", "vr", "ovr", "quest", "santacruz", "eureka", "android", "app", "apk", "games", "studio", "oculus"}
+            parts = [p for p in stem.split(".") if p and p.lower() not in generic]
+            if len(parts) >= 2 and parts[0].lower().endswith("labs"):
+                parts = parts[1:]
+            s = " ".join(parts[-2:] if len(parts) > 2 else parts) if parts else stem.split(".")[-1]
     s = re.sub(r"-(VRP|VRLOC|NIF|ROOKIE|QUEST).*$", "", s, flags=re.IGNORECASE)
     s = re.sub(r"\(.*?\)", " ", s)
     s = re.sub(r"\+\s*(All DLC|QuestPatcher|with assets).*$", "", s, flags=re.IGNORECASE)
