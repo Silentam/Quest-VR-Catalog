@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """
-Builds and updates the public Meta Quest VR catalog JSON (`catalog_2420.json`)
-from official HTTP 200 JSON/Atom endpoints, BitTorrent swarm ut_metadata,
-and public Steam / SideQuest cover APIs.
+Builds and enriches the public Meta Quest VR catalog JSON (`catalog_2420.json`)
+from public HTTP 200 endpoints, BitTorrent swarm ut_metadata, OculusDB store dump,
+Steam Store Russian metadata/screenshots, SideQuest API, and mirrors covers
+into `covers/<id>.jpg` for fast HTTP 200 delivery without Cloudflare.
 """
 
 from __future__ import annotations
@@ -10,6 +11,8 @@ from __future__ import annotations
 import argparse
 import concurrent.futures
 import datetime as dt
+import html
+import io
 import json
 import os
 import re
@@ -26,11 +29,13 @@ from typing import Any
 
 PVC_URL = os.environ.get("CATALOG_PVC_URL", "https://api.rutracker.cc/v1/static/pvc/f/2420")
 ATOM_URL = os.environ.get("CATALOG_ATOM_URL", "https://feed.rutracker.cc/atom/f/2420.atom")
+OCULUSDB_ALLAPPS_URL = "https://oculusdb.rui2015.me/api/v1/allapps"
+RAW_COVERS_BASE = "https://raw.githubusercontent.com/Silentam/Quest-VR-Catalog/main/covers"
 
 MAX_LOOKUP_CANDIDATES = int(os.environ.get("CATALOG_MAX_LOOKUPS", "1700"))
-METADATA_BUDGET_SECONDS = int(os.environ.get("CATALOG_METADATA_BUDGET_SEC", "420"))
+METADATA_BUDGET_SECONDS = int(os.environ.get("CATALOG_METADATA_BUDGET_SEC", "180"))
 SLIDING_WINDOW_SIZE = 180
-PER_TORRENT_TIMEOUT_SEC = 28
+PER_TORRENT_TIMEOUT_SEC = 25
 
 PUBLIC_TRACKERS = [
     "udp://tracker.opentrackr.org:1337/announce",
@@ -48,7 +53,7 @@ SWARM_RESOLVE_TRACKERS = [
 ] + PUBLIC_TRACKERS[:4]
 
 PACKAGE_COMPONENT_RE = re.compile(
-    r"^(?:com|org|net|io|de|jp|ru|uk|fr|games|vr|oculus|unity|unreal|alvr|icosa)\.[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+$"
+    r"^(?:com|org|net|io|de|jp|ru|uk|fr|cn|xyz|games|vr|oculus|unity|unreal|alvr|icosa)\.[A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+$"
 )
 OBB_FILE_RE = re.compile(r"^(?:main|patch)\.\d+\.([A-Za-z0-9_]+(?:\.[A-Za-z0-9_]+)+)\.obb$", re.IGNORECASE)
 VERSION_TOKEN_RE = re.compile(r"(?:^|[\s_\[\(])v(\d+(?:\.\d+){0,3}[A-Za-z]?)(?:$|[\s_\]\)])", re.IGNORECASE)
@@ -58,13 +63,36 @@ TOPIC_ID_RE = re.compile(r"(?:/t/|viewtopic\.php\?t=)(\d+)")
 
 STOPWORDS = {"vr", "the", "a", "an", "of", "for", "and", "in", "to", "edition", "meta", "quest", "oculus"}
 
+KNOWN_PACKAGE_OVERRIDES: dict[str, tuple[str, str]] = {
+    "com.anagan.qgo": ("Quest Games Optimizer", "Утилиты VR"),
+    "cn.vr4p.oculus4xvrplayerov": ("4XVR Video Player", "Утилиты VR"),
+    "xyz.skybox.player.ovr": ("SKYBOX VR Video Player", "Утилиты VR"),
+    "alvr.client.stable": ("ALVR Client XR", "Утилиты VR"),
+    "icosa.openbrush": ("Open Brush VR", "Творчество"),
+    "com.drbeef.questzdoom": ("QuestZDoom VR", "Шутер"),
+    "org.citra.emu": ("CitraVR", "Симулятор"),
+}
+
+OCULUS_GENRE_MAP: list[tuple[str, list[str]]] = [
+    ("Шутер", ["shooter", "fps", "gun"]),
+    ("Ритм", ["music", "rhythm", "dance"]),
+    ("Спорт", ["sport", "fitness", "boxing", "tennis", "golf"]),
+    ("Хоррор", ["horror", "scary", "survival"]),
+    ("Головоломка", ["puzzle", "escape"]),
+    ("Симулятор", ["simulation", "sim", "flight", "racing", "vehicle"]),
+    ("Приключения", ["adventure", "narrative", "rpg", "exploration", "story"]),
+    ("Творчество", ["art", "creativity", "design", "education"]),
+    ("Утилиты VR", ["utility", "utilities", "media", "video", "productivity", "social", "entertainment"]),
+    ("Экшен", ["action", "arcade", "fighting", "sandbox", "casual", "strategy"]),
+]
+
 
 def http_get_bytes(url: str, timeout: int = 25) -> bytes:
     req = urllib.request.Request(
         url,
         headers={
             "User-Agent": "Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36",
-            "Accept": "application/json, application/atom+xml, application/xml, text/xml, */*",
+            "Accept": "application/json, application/atom+xml, application/xml, text/xml, image/*, */*",
         },
     )
     with urllib.request.urlopen(req, timeout=timeout) as resp:
@@ -98,21 +126,30 @@ def iso_date_from_unix(ts: int) -> str:
 def infer_category(text: str) -> str:
     low = text.lower()
     mapping = [
-        ("Шутер", ["шутер", "shooter", "fps", "doom", "zdoom", "pavlov", "contractors", "breachers", "tactical", "sniper", "arizona", "resident"]),
-        ("Ритм", ["ритм", "rhythm", "beat saber", "synth riders", "pistol whip", "music", "dance", "unplugged"]),
-        ("Спорт", ["спорт", "sport", "tennis", "golf", "boxing", "fitness", "eleven", "thrill", "climb", "kayak"]),
-        ("Хоррор", ["хоррор", "horror", "zombie", "walking dead", "phasmo", "fnaf", "exorcist"]),
-        ("Симулятор", ["симулятор", "sim", "flight", "racing", "craft", "cooking", "farm", "pcvr", "emu", "citra", "jobsimulator", "virtual desktop"]),
-        ("Головоломка", ["головолом", "puzzle", "tetris", "room", "moss", "myst", "red matter", "bricktales"]),
-        ("Приключения", ["приключ", "adventure", "rpg", "quest", "story", "assassin", "batman", "metro", "asgard", "wrath"]),
-        ("Творчество", ["творчеств", "рисован", "paint", "sculpt", "brush", "gravity sketch", "vermilion"]),
-        ("Утилиты VR", ["утилит", "alvr", "virtual desktop", "player", "skybox", "4xvr", "moon", "launcher", "streaming"]),
-        ("Экшен", ["экшен", "action", "bonelab", "blade", "sorcery", "superhot", "arcade", "аркад", "sandbox", "песочниц"]),
+        ("Шутер", ["шутер", "shooter", "fps", "doom", "zdoom", "pavlov", "contractors", "breachers", "tactical", "sniper", "arizona", "resident", "pistol whip", "superhot", "zero caliber", "onward", "ghosts of tabor"]),
+        ("Ритм", ["ритм", "rhythm", "beat saber", "synth riders", "music", "dance", "unplugged", "ragnarock", "samba"]),
+        ("Спорт", ["спорт", "sport", "tennis", "golf", "boxing", "fitness", "eleven", "thrill", "climb", "kayak", "walkabout", "golf+"]),
+        ("Хоррор", ["хоррор", "horror", "zombie", "walking dead", "phasmo", "fnaf", "exorcist", "propagation"]),
+        ("Симулятор", ["симулятор", "sim", "flight", "racing", "craft", "cooking", "farm", "pcvr", "emu", "citra", "jobsimulator", "job simulator", "vacation simulator", "green hell"]),
+        ("Головоломка", ["головолом", "puzzle", "tetris", "room", "moss", "myst", "red matter", "bricktales", "cubism", "i expect you to die"]),
+        ("Приключения", ["приключ", "adventure", "rpg", "quest", "story", "assassin", "batman", "metro", "asgard", "wrath", "behemoth", "wanderer", "hubris"]),
+        ("Творчество", ["творчеств", "рисован", "paint", "sculpt", "brush", "gravity sketch", "vermilion", "open brush"]),
+        ("Утилиты VR", ["утилит", "alvr", "virtual desktop", "player", "skybox", "4xvr", "moon", "launcher", "streaming", "optimizer", "qgo", "immersive"]),
+        ("Экшен", ["экшен", "action", "bonelab", "blade", "sorcery", "arcade", "аркад", "sandbox", "песочниц", "battleglide", "underdogs"]),
     ]
     for cat, keywords in mapping:
         if any(k in low for k in keywords):
             return cat
     return "VR-игры"
+
+
+def map_oculus_genres(genre_names: list[str] | None, fallback_title: str) -> str:
+    if genre_names:
+        joined = " ".join(str(g).lower() for g in genre_names)
+        for cat, kws in OCULUS_GENRE_MAP:
+            if any(k in joined for k in kws):
+                return cat
+    return infer_category(fallback_title)
 
 
 def clean_bracket_title(raw_title: str) -> tuple[str, list[str], str, str]:
@@ -201,13 +238,20 @@ def extract_package_and_tags_from_files(file_entries: list[tuple[str, int]]) -> 
         tags.append("Архив APK+OBB")
 
     sorted_files = sorted(file_entries, key=lambda x: x[1], reverse=True)
-    preview_lines = [f"• {p} ({format_size_human(sz)})" for p, sz in sorted_files[:7] if sz > 0]
+    preview_lines = [f"• {p} ({format_size_human(sz)})" for p, sz in sorted_files[:6] if sz > 0]
     desc_parts = []
     if detected_pkg:
         desc_parts.append(f"Пакет Android: {detected_pkg}")
     if preview_lines:
         desc_parts.append("Состав раздачи:\n" + "\n".join(preview_lines))
     return detected_pkg, tags, "\n\n".join(desc_parts)
+
+
+def extract_file_section(desc: str) -> str:
+    idx = desc.find("Состав раздачи:")
+    if idx >= 0:
+        return desc[idx:].strip()
+    return ""
 
 
 def metadata_record_from_raw(topic_id: str, raw_name: str, file_entries: list[tuple[str, int]]) -> dict[str, Any]:
@@ -337,9 +381,9 @@ def parse_pvc_json(json_bytes: bytes) -> dict[str, dict[str, Any]]:
     return out
 
 
-def resolve_via_libtorrent(candidates: list[dict[str, Any]]) -> dict[str, dict[str, Any]]:
+def resolve_via_libtorrent(candidates: list[dict[str, Any]], budget_seconds: int) -> dict[str, dict[str, Any]]:
     resolved: dict[str, dict[str, Any]] = {}
-    if not candidates:
+    if not candidates or budget_seconds <= 0:
         return resolved
 
     try:
@@ -348,7 +392,7 @@ def resolve_via_libtorrent(candidates: list[dict[str, Any]]) -> dict[str, dict[s
         print(f"[sync] libtorrent not installed ({exc}); skipping swarm metadata lookup.")
         return resolved
 
-    print(f"[sync] Starting libtorrent metadata resolution for {len(candidates)} hashes (budget={METADATA_BUDGET_SECONDS}s)...")
+    print(f"[sync] Starting libtorrent metadata resolution for {len(candidates)} hashes (budget={budget_seconds}s)...", flush=True)
     temp_dir = tempfile.mkdtemp(prefix="quest_meta_")
 
     ses = lt.session(
@@ -392,12 +436,13 @@ def resolve_via_libtorrent(candidates: list[dict[str, Any]]) -> dict[str, dict[s
 
     enqueue_next()
 
-    while active and (time.monotonic() - started) < METADATA_BUDGET_SECONDS:
+    while active and (time.monotonic() - started) < budget_seconds:
         now = time.monotonic()
         if (now - last_log) >= 30.0:
             print(
-                f"[sync] Progress: resolved={len(resolved)}, active={len(active)}, "
-                f"remaining={len(queue)}, elapsed={now - started:.0f}s"
+                f"[sync] Swarm progress: resolved={len(resolved)}, active={len(active)}, "
+                f"remaining={len(queue)}, elapsed={now - started:.0f}s",
+                flush=True,
             )
             last_log = now
         done_hashes: list[str] = []
@@ -435,28 +480,53 @@ def resolve_via_libtorrent(candidates: list[dict[str, Any]]) -> dict[str, dict[s
         except Exception:
             pass
 
-    print(f"[sync] Resolved metadata for {len(resolved)} torrents in {time.monotonic() - started:.1f}s.")
+    print(f"[sync] Resolved metadata for {len(resolved)} torrents in {time.monotonic() - started:.1f}s.", flush=True)
     return resolved
 
 
-def strip_noise_for_cover_search(raw_title: str) -> str:
+def strip_release_clutter(raw_title: str) -> str:
     s = raw_title.strip()
     if s.lower().endswith(".apk"):
-        # e.g. xyz.skybox.player.ovr.apk -> "skybox player"
         stem = s[:-4]
         if "." in stem:
-            generic = {"com", "org", "net", "xyz", "cn", "io", "de", "uk", "ru", "vr", "ovr", "quest", "santacruz", "eureka", "android", "app", "apk", "games", "studio", "oculus"}
+            generic = {
+                "com", "org", "net", "xyz", "cn", "io", "de", "uk", "ru", "vr", "ovr",
+                "quest", "santacruz", "eureka", "android", "app", "apk", "games",
+                "studio", "oculus", "vrloc", "vrp",
+            }
             parts = [p for p in stem.split(".") if p and p.lower() not in generic]
             if len(parts) >= 2 and parts[0].lower().endswith("labs"):
                 parts = parts[1:]
             s = " ".join(parts[-2:] if len(parts) > 2 else parts) if parts else stem.split(".")[-1]
-    s = re.sub(r"-(VRP|VRLOC|NIF|ROOKIE|QUEST).*$", "", s, flags=re.IGNORECASE)
-    s = re.sub(r"\(.*?\)", " ", s)
+    s = re.sub(r"-(VRP|VRLOC|NIF|ROOKIE|QUEST|R\d+|v\d+).*$", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\((Inc Lang Packs|with assets|manual install|Quest\d*)\)", " ", s, flags=re.IGNORECASE)
     s = re.sub(r"\+\s*(All DLC|QuestPatcher|with assets).*$", "", s, flags=re.IGNORECASE)
-    s = re.sub(r"\bv\.?\s*\d+.*$", "", s, flags=re.IGNORECASE)
-    s = re.sub(r"[-_:]+", " ", s)
+    s = re.sub(r"\bv\.?\s*\d[\w.+_-]*$", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\bRUS\b|\bENG\b", "", s, flags=re.IGNORECASE)
+    s = re.sub(r"\s*[-_:]+\s*$", "", s)
     s = re.sub(r"\s{2,}", " ", s).strip()
-    return s
+    if s and s.islower():
+        s = s.title()
+    return s or raw_title.strip()
+
+
+def normalize_package_variants(pkg: str) -> list[str]:
+    clean = pkg.strip().lower()
+    if not clean:
+        return []
+    variants = [clean]
+    for prefix in ("vrloc.", "vrp.", "nif.", "quest."):
+        if clean.startswith(prefix):
+            variants.append(clean[len(prefix):])
+    if clean.endswith(".apk"):
+        variants.append(clean[:-4])
+    return list(dict.fromkeys(v for v in variants if v))
+
+
+def normalize_match_key(text: str) -> str:
+    cleaned = strip_release_clutter(text).lower()
+    cleaned = re.sub(r"[^a-z0-9]+", "", cleaned)
+    return cleaned
 
 
 def tokenize_title(s: str) -> set[str]:
@@ -464,7 +534,7 @@ def tokenize_title(s: str) -> set[str]:
     return {t for t in tokens if t not in STOPWORDS}
 
 
-def is_strong_title_match(query_clean: str, candidate_name: str) -> bool:
+def is_strong_title_match(query_clean: str, candidate_name: str, threshold: float = 0.70) -> bool:
     q_low = query_clean.lower().strip()
     c_low = candidate_name.lower().strip()
     if not q_low or not c_low:
@@ -479,107 +549,396 @@ def is_strong_title_match(query_clean: str, candidate_name: str) -> bool:
     if not common:
         return False
     if len(q_toks) == 1:
-        return q_toks.issubset(c_toks) and len(c_toks) <= 4
+        return q_toks.issubset(c_toks) and len(c_toks) <= 3
     overlap = len(common) / float(len(q_toks))
-    return overlap >= 0.65
+    return overlap >= threshold
 
 
-def lookup_steam_cover(query_clean: str) -> tuple[str, bool]:
-    """Returns (poster_url, rate_limited)."""
-    url = "https://store.steampowered.com/api/storesearch/?term=" + urllib.parse.quote(query_clean) + "&l=english&cc=US"
+def clean_oculus_description(raw_desc: str) -> str:
+    if not raw_desc:
+        return ""
+    text = html.unescape(raw_desc)
+    # Remove OculusDB embedded markdown video/image JSON placeholders like ![{"type":"video"...}](https://...)
+    text = re.sub(r"!\[[^\]]*\]\([^)]*\)", "", text)
+    text = re.sub(r"\[([^\]]+)\]\((https?://[^)]+)\)", r"\1", text)
+    text = text.replace("\r\n", "\n")
+    text = re.sub(r"\n{3,}", "\n\n", text)
+    return text.strip()
+
+
+def load_oculusdb_index(cache_file: Path | None = None) -> tuple[dict[str, dict[str, Any]], dict[str, dict[str, Any]]]:
+    by_pkg: dict[str, dict[str, Any]] = {}
+    by_name: dict[str, dict[str, Any]] = {}
+    raw_bytes = b""
+
     try:
-        data = json.loads(http_get_bytes(url, timeout=6).decode("utf-8"))
-        for item in data.get("items", [])[:4]:
+        if cache_file and cache_file.exists() and (time.time() - cache_file.stat().st_mtime) < 12 * 3600:
+            raw_bytes = cache_file.read_bytes()
+        else:
+            print(f"[sync] Downloading Meta Quest Store dump ({OCULUSDB_ALLAPPS_URL})...", flush=True)
+            raw_bytes = http_get_bytes(OCULUSDB_ALLAPPS_URL, timeout=90)
+            if cache_file:
+                cache_file.parent.mkdir(parents=True, exist_ok=True)
+                cache_file.write_bytes(raw_bytes)
+    except Exception as exc:
+        print(f"[sync] Warning fetching OculusDB allapps: {exc}", flush=True)
+        if cache_file and cache_file.exists():
+            raw_bytes = cache_file.read_bytes()
+
+    if not raw_bytes:
+        return by_pkg, by_name
+
+    try:
+        apps = json.loads(raw_bytes.decode("utf-8"))
+    except Exception as exc:
+        print(f"[sync] Warning decoding OculusDB JSON: {exc}", flush=True)
+        return by_pkg, by_name
+
+    if not isinstance(apps, list):
+        return by_pkg, by_name
+
+    for app in apps:
+        if not isinstance(app, dict):
+            continue
+        display_name = str(app.get("displayName") or app.get("display_name") or app.get("appName") or "").strip()
+        if not display_name:
+            continue
+        pkg = str(app.get("packageName") or "").strip()
+        desc = clean_oculus_description(str(app.get("display_long_description") or app.get("display_long_description_unprocessed") or ""))
+        img = str(app.get("img") or "").strip()
+        genres = [str(x) for x in (app.get("genre_names") or []) if x]
+        publisher = str(app.get("publisher_name") or "").strip()
+        hmds = [str(x).upper() for x in (app.get("supported_hmd_platforms") or []) if x]
+
+        record = {
+            "id": str(app.get("id") or ""),
+            "title": display_name,
+            "packageName": pkg,
+            "description": desc,
+            "img": img,
+            "genres": genres,
+            "publisher": publisher,
+            "hmds": hmds,
+        }
+
+        if pkg:
+            low_pkg = pkg.lower()
+            existing = by_pkg.get(low_pkg)
+            if existing is None or (not existing["img"] and img) or (len(desc) > len(existing["description"])):
+                by_pkg[low_pkg] = record
+
+        key = normalize_match_key(display_name)
+        if len(key) >= 4:
+            existing_n = by_name.get(key)
+            if existing_n is None or (not existing_n["img"] and img) or (not existing_n["packageName"] and pkg):
+                by_name[key] = record
+
+    print(f"[sync] Indexed OculusDB: {len(by_pkg)} packages, {len(by_name)} named titles.", flush=True)
+    return by_pkg, by_name
+
+
+def lookup_steam_full(query_clean: str) -> tuple[dict[str, Any] | None, bool]:
+    """Returns (steam_metadata, rate_limited)."""
+    search_url = "https://store.steampowered.com/api/storesearch/?term=" + urllib.parse.quote(query_clean) + "&l=english&cc=US"
+    try:
+        search_data = json.loads(http_get_bytes(search_url, timeout=8).decode("utf-8"))
+        matched_appid = None
+        for item in search_data.get("items", [])[:4]:
             name = str(item.get("name", ""))
             appid = item.get("id")
-            if appid and is_strong_title_match(query_clean, name):
-                return f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{appid}/header.jpg", False
+            if appid and is_strong_title_match(query_clean, name, threshold=0.70):
+                matched_appid = int(appid)
+                break
+        if not matched_appid:
+            return None, False
+
+        details_url = f"https://store.steampowered.com/api/appdetails?appids={matched_appid}&l=russian"
+        details_raw = json.loads(http_get_bytes(details_url, timeout=8).decode("utf-8"))
+        entry = details_raw.get(str(matched_appid), {})
+        if not entry.get("success"):
+            return {
+                "appid": matched_appid,
+                "coverUrl": f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{matched_appid}/header.jpg",
+                "shortDesc": "",
+                "screenshots": [],
+                "genres": [],
+            }, False
+
+        data = entry.get("data", {})
+        short_desc = html.unescape(re.sub(r"<[^>]+>", " ", str(data.get("short_description") or ""))).strip()
+        short_desc = re.sub(r"\s{2,}", " ", short_desc)
+        shots = []
+        for s in (data.get("screenshots") or [])[:4]:
+            u = str(s.get("path_thumbnail") or s.get("path_full") or "").strip()
+            if u.startswith("https://"):
+                u = u.replace("https://shared.akamai.steamstatic.com/", "https://shared.fastly.steamstatic.com/")
+                shots.append(u)
+        genres = [str(g.get("description")) for g in (data.get("genres") or []) if g.get("description")]
+        return {
+            "appid": matched_appid,
+            "name": str(data.get("name") or "").strip(),
+            "coverUrl": f"https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/{matched_appid}/header.jpg",
+            "shortDesc": short_desc,
+            "screenshots": shots,
+            "genres": genres,
+        }, False
     except urllib.error.HTTPError as e:
         if e.code == 429:
-            return "", True
+            return None, True
     except Exception:
         pass
-    return "", False
+    return None, False
 
 
-def lookup_sidequest_cover(query_clean: str) -> str:
+def lookup_sidequest_full(query_clean: str) -> dict[str, Any] | None:
     url = "https://api.sidequestvr.com/v2/apps?search=" + urllib.parse.quote(query_clean) + "&limit=3"
     try:
-        items = json.loads(http_get_bytes(url, timeout=6).decode("utf-8"))
+        items = json.loads(http_get_bytes(url, timeout=8).decode("utf-8"))
         if isinstance(items, list):
             for item in items[:3]:
-                name = str(item.get("name", ""))
-                img = str(item.get("image_url", "") or item.get("app_banner", "")).strip()
-                if img.startswith("https://") and is_strong_title_match(query_clean, name):
-                    return img
+                name = str(item.get("name") or "").strip()
+                img = str(item.get("image_url") or item.get("app_banner") or "").strip()
+                summary = html.unescape(str(item.get("summary") or "")).strip()
+                if is_strong_title_match(query_clean, name, threshold=0.70):
+                    return {
+                        "name": name,
+                        "coverUrl": img if img.startswith("https://") else "",
+                        "summary": summary,
+                    }
     except Exception:
         pass
-    return ""
+    return None
 
 
-def enrich_covers(games: list[dict[str, Any]], cache_path: Path, max_covers: int) -> None:
-    if max_covers <= 0:
-        return
+def is_cyrillic(text: str) -> bool:
+    return bool(re.search(r"[а-яА-ЯёЁ]", text))
 
-    cache: dict[str, str] = {}
+
+def has_real_store_description(desc: str) -> bool:
+    if not desc:
+        return False
+    stripped = desc.strip()
+    if stripped.startswith("VR-приложение / игра для Meta Quest."):
+        return False
+    if stripped.startswith("Пакет Android:") or stripped.startswith("Состав раздачи:"):
+        return False
+    return len(stripped) > 40
+
+
+def enrich_steam_and_sidequest(
+    games: list[dict[str, Any]],
+    cover_sources: dict[str, str],
+    oculus_matched_ids: set[str],
+    cache_path: Path,
+    max_steam_details: int,
+    max_sidequest: int,
+) -> None:
+    cache: dict[str, dict[str, Any]] = {}
     if cache_path.exists():
         try:
             cache = json.loads(cache_path.read_text(encoding="utf-8"))
         except Exception:
             cache = {}
 
-    pending: list[tuple[dict[str, Any], str]] = []
-    for g in games:
-        if g.get("posterUrl"):
-            continue
-        gid = g["id"]
-        if gid in cache:
-            if cache[gid]:
-                g["posterUrl"] = cache[gid]
-            continue
-        query_clean = strip_noise_for_cover_search(g["title"])
-        if len(query_clean) < 3:
-            cache[gid] = ""
-            continue
-        if len(pending) < max_covers:
-            pending.append((g, query_clean))
-
-    if not pending:
-        print(f"[sync] Covers up to date (total cached={len(cache)}).", flush=True)
-        return
-
-    print(f"[sync] Looking up covers for {len(pending)} titles (parallel)...", flush=True)
+    steam_checked = 0
+    sidequest_checked = 0
     steam_limited = threading.Event()
-    matched = 0
-    done = 0
     lock = threading.Lock()
 
-    def worker(item: tuple[dict[str, Any], str]) -> None:
-        nonlocal matched, done
-        g, query_clean = item
-        poster = ""
-        if not steam_limited.is_set():
-            poster, is_429 = lookup_steam_cover(query_clean)
-            if is_429 and not steam_limited.is_set():
-                steam_limited.set()
-                print("[sync] Steam API rate limit (429) hit; continuing with SideQuest API.", flush=True)
-        if not poster:
-            poster = lookup_sidequest_cover(query_clean)
-        with lock:
-            cache[g["id"]] = poster
-            if poster:
-                g["posterUrl"] = poster
-                matched += 1
-            done += 1
-            if done % 50 == 0 or done == len(pending):
-                print(f"[sync] Covers progress: {done}/{len(pending)} checked, {matched} matched.", flush=True)
+    # Phase 1: Apply already-cached Steam / SideQuest enrichments immediately
+    steam_pending: list[tuple[dict[str, Any], str]] = []
+    for g in games:
+        gid = g["id"]
+        entry = cache.get(gid, {})
+        st = entry.get("steam")
+        if isinstance(st, dict) and st.get("found"):
+            shots = st.get("screenshots") or []
+            if shots and not g.get("screenshotUrls"):
+                g["screenshotUrls"] = shots
+            ru_desc = str(st.get("shortDesc") or "").strip()
+            if ru_desc and is_cyrillic(ru_desc) and ru_desc[:40] not in g["description"]:
+                if has_real_store_description(g["description"]):
+                    g["description"] = f"{ru_desc}\n\n{g['description']}"
+                else:
+                    files_tail = extract_file_section(g["description"])
+                    g["description"] = f"{ru_desc}\n\n{files_tail}".strip() if files_tail else ru_desc
+            elif ru_desc and not has_real_store_description(g["description"]):
+                files_tail = extract_file_section(g["description"])
+                g["description"] = f"{ru_desc}\n\n{files_tail}".strip() if files_tail else ru_desc
+            if st.get("coverUrl") and gid not in cover_sources and not g.get("posterUrl"):
+                cover_sources[gid] = st["coverUrl"]
+        elif "steam" not in entry and len(steam_pending) < max_steam_details:
+            q = strip_release_clutter(g["title"])
+            if len(q) >= 3:
+                steam_pending.append((g, q))
 
-    with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
-        list(pool.map(worker, pending))
+    if steam_pending:
+        print(f"[sync] Fetching Steam RU metadata & screenshots for {len(steam_pending)} games...", flush=True)
+
+        def steam_worker(item: tuple[dict[str, Any], str]) -> None:
+            nonlocal steam_checked
+            g, q = item
+            if steam_limited.is_set():
+                return
+            st_res, is_429 = lookup_steam_full(q)
+            if is_429:
+                if not steam_limited.is_set():
+                    steam_limited.set()
+                    print("[sync] Steam API rate limit (429) reached; pausing Steam queries until next run.", flush=True)
+                return
+            with lock:
+                ent = cache.setdefault(g["id"], {})
+                if st_res:
+                    ent["steam"] = {"found": True, **st_res}
+                    if st_res.get("screenshots") and not g.get("screenshotUrls"):
+                        g["screenshotUrls"] = st_res["screenshots"]
+                    ru_desc = str(st_res.get("shortDesc") or "").strip()
+                    if ru_desc and is_cyrillic(ru_desc) and ru_desc[:40] not in g["description"]:
+                        if has_real_store_description(g["description"]):
+                            g["description"] = f"{ru_desc}\n\n{g['description']}"
+                        else:
+                            files_tail = extract_file_section(g["description"])
+                            g["description"] = f"{ru_desc}\n\n{files_tail}".strip() if files_tail else ru_desc
+                    elif ru_desc and not has_real_store_description(g["description"]):
+                        files_tail = extract_file_section(g["description"])
+                        g["description"] = f"{ru_desc}\n\n{files_tail}".strip() if files_tail else ru_desc
+                    if st_res.get("coverUrl") and g["id"] not in cover_sources and not g.get("posterUrl"):
+                        cover_sources[g["id"]] = st_res["coverUrl"]
+                else:
+                    ent["steam"] = {"found": False}
+                steam_checked += 1
+                if steam_checked % 40 == 0 or steam_checked == len(steam_pending):
+                    print(f"[sync] Steam progress: {steam_checked}/{len(steam_pending)}", flush=True)
+            time.sleep(0.25)
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=4) as pool:
+            list(pool.map(steam_worker, steam_pending))
+
+    # Phase 2: SideQuest fallback for games missing OculusDB + Steam metadata
+    sq_pending: list[tuple[dict[str, Any], str]] = []
+    for g in games:
+        gid = g["id"]
+        entry = cache.get(gid, {})
+        sq = entry.get("sidequest")
+        if isinstance(sq, dict) and sq.get("found"):
+            if gid not in oculus_matched_ids and sq.get("name"):
+                g["title"] = sq["name"]
+            if sq.get("summary") and not has_real_store_description(g["description"]):
+                files_tail = extract_file_section(g["description"])
+                g["description"] = f"{sq['summary']}\n\n{files_tail}".strip() if files_tail else sq["summary"]
+            if sq.get("coverUrl") and gid not in cover_sources and not g.get("posterUrl"):
+                cover_sources[gid] = sq["coverUrl"]
+        elif gid not in oculus_matched_ids and "sidequest" not in entry and len(sq_pending) < max_sidequest:
+            if not has_real_store_description(g["description"]) or (gid not in cover_sources and not g.get("posterUrl")):
+                q = strip_release_clutter(g["title"])
+                if len(q) >= 3:
+                    sq_pending.append((g, q))
+
+    if sq_pending:
+        print(f"[sync] Fetching SideQuest metadata for {len(sq_pending)} games...", flush=True)
+
+        def sq_worker(item: tuple[dict[str, Any], str]) -> None:
+            nonlocal sidequest_checked
+            g, q = item
+            res = lookup_sidequest_full(q)
+            with lock:
+                ent = cache.setdefault(g["id"], {})
+                if res:
+                    ent["sidequest"] = {"found": True, **res}
+                    if g["id"] not in oculus_matched_ids and res.get("name"):
+                        g["title"] = res["name"]
+                    if res.get("summary") and not has_real_store_description(g["description"]):
+                        files_tail = extract_file_section(g["description"])
+                        g["description"] = f"{res['summary']}\n\n{files_tail}".strip() if files_tail else res["summary"]
+                    if res.get("coverUrl") and g["id"] not in cover_sources and not g.get("posterUrl"):
+                        cover_sources[g["id"]] = res["coverUrl"]
+                else:
+                    ent["sidequest"] = {"found": False}
+                sidequest_checked += 1
+                if sidequest_checked % 40 == 0 or sidequest_checked == len(sq_pending):
+                    print(f"[sync] SideQuest progress: {sidequest_checked}/{len(sq_pending)}", flush=True)
+
+        with concurrent.futures.ThreadPoolExecutor(max_workers=6) as pool:
+            list(pool.map(sq_worker, sq_pending))
 
     cache_path.parent.mkdir(parents=True, exist_ok=True)
     cache_path.write_text(json.dumps(cache, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    print(f"[sync] Cover enrichment checked {done} titles, matched {matched} new posters (total cached={len(cache)}).", flush=True)
+
+
+def mirror_covers_to_repo(
+    games: list[dict[str, Any]],
+    cover_sources: dict[str, str],
+    covers_dir: Path,
+    max_mirrors: int,
+) -> None:
+    covers_dir.mkdir(parents=True, exist_ok=True)
+    try:
+        from PIL import Image  # type: ignore
+    except Exception as exc:
+        print(f"[sync] Pillow not installed ({exc}); falling back to direct source cover URLs.", flush=True)
+        for g in games:
+            src = cover_sources.get(g["id"], "")
+            if src and not g.get("posterUrl"):
+                g["posterUrl"] = src
+        return
+
+    tasks: list[tuple[dict[str, Any], str, Path]] = []
+    reused = 0
+
+    for g in games:
+        gid = g["id"]
+        local_file = covers_dir / f"{gid}.jpg"
+        if local_file.exists() and local_file.stat().st_size > 1500:
+            g["posterUrl"] = f"{RAW_COVERS_BASE}/{gid}.jpg"
+            reused += 1
+            continue
+
+        src = cover_sources.get(gid) or g.get("posterUrl", "")
+        if src and src.startswith("https://") and not src.startswith(RAW_COVERS_BASE):
+            if len(tasks) < max_mirrors:
+                tasks.append((g, src, local_file))
+            elif not g.get("posterUrl"):
+                g["posterUrl"] = src
+
+    if not tasks:
+        print(f"[sync] Mirrored covers already present on disk: {reused}.", flush=True)
+        return
+
+    print(f"[sync] Mirroring & compressing {len(tasks)} covers to {covers_dir} (reused={reused})...", flush=True)
+    ok_count = 0
+    done_count = 0
+    lock = threading.Lock()
+
+    def mirror_one(item: tuple[dict[str, Any], str, Path]) -> None:
+        nonlocal ok_count, done_count
+        g, src_url, out_file = item
+        mirrored_ok = False
+        try:
+            img_bytes = http_get_bytes(src_url, timeout=10)
+            with Image.open(io.BytesIO(img_bytes)) as im:
+                im = im.convert("RGB")
+                im.thumbnail((440, 440))
+                out_buf = io.BytesIO()
+                im.save(out_buf, format="JPEG", quality=78, optimize=True)
+                out_file.write_bytes(out_buf.getvalue())
+                mirrored_ok = True
+        except Exception:
+            mirrored_ok = False
+
+        with lock:
+            if mirrored_ok:
+                g["posterUrl"] = f"{RAW_COVERS_BASE}/{g['id']}.jpg"
+                ok_count += 1
+            elif src_url.startswith("https://"):
+                # Keep direct non-expired Steam/SideQuest URL if external oculuscdn fetch failed
+                if "scontent" not in src_url and "oculuscdn" not in src_url:
+                    g["posterUrl"] = src_url
+            done_count += 1
+            if done_count % 100 == 0 or done_count == len(tasks):
+                print(f"[sync] Covers mirrored: {done_count}/{len(tasks)} (saved={ok_count})", flush=True)
+
+    with concurrent.futures.ThreadPoolExecutor(max_workers=12) as pool:
+        list(pool.map(mirror_one, tasks))
 
 
 def load_existing_catalog(output_root: Path) -> dict[str, dict[str, Any]]:
@@ -599,7 +958,7 @@ def load_existing_catalog(output_root: Path) -> dict[str, dict[str, Any]]:
                 if gid:
                     by_id[gid] = item
             if by_id:
-                print(f"[sync] Loaded {len(by_id)} existing games from {candidate}.")
+                print(f"[sync] Loaded {len(by_id)} existing games from {candidate}.", flush=True)
                 break
         except Exception as exc:
             print(f"[sync] Warning reading {candidate}: {exc}")
@@ -612,7 +971,9 @@ def main() -> int:
     parser.add_argument("--import-jsonl", default="", help="Optional JSONL from LocalMetadataHarvester")
     parser.add_argument("--pvc-file", default="", help="Optional pre-fetched PVC JSON file")
     parser.add_argument("--skip-swarm", action="store_true", help="Skip Python libtorrent swarm lookup")
-    parser.add_argument("--max-covers", type=int, default=80, help="Max new cover lookups per run")
+    parser.add_argument("--max-steam-details", type=int, default=220, help="Max new Steam RU metadata queries per run")
+    parser.add_argument("--max-sidequest", type=int, default=200, help="Max new SideQuest queries per run")
+    parser.add_argument("--max-mirror-covers", type=int, default=1600, help="Max new covers to mirror locally per run")
     args = parser.parse_args()
 
     output_root = Path(args.output_root).resolve()
@@ -626,17 +987,17 @@ def main() -> int:
     if args.pvc_file and Path(args.pvc_file).exists():
         pvc_bytes = Path(args.pvc_file).read_bytes()
     else:
-        print(f"[sync] Fetching PVC index: {PVC_URL}")
+        print(f"[sync] Fetching PVC index: {PVC_URL}", flush=True)
         pvc_bytes = http_get_bytes(PVC_URL)
 
     pvc_map = parse_pvc_json(pvc_bytes)
-    print(f"[sync] Loaded {len(pvc_map)} active torrent hashes from PVC.")
+    print(f"[sync] Loaded {len(pvc_map)} active torrent hashes from PVC.", flush=True)
 
     atom_map: dict[str, dict[str, Any]] = {}
     try:
-        print(f"[sync] Fetching Atom feed: {ATOM_URL}")
+        print(f"[sync] Fetching Atom feed: {ATOM_URL}", flush=True)
         atom_map = parse_atom_feed(http_get_bytes(ATOM_URL))
-        print(f"[sync] Loaded {len(atom_map)} Atom entries.")
+        print(f"[sync] Loaded {len(atom_map)} Atom entries.", flush=True)
     except Exception as exc:
         print(f"[sync] Warning fetching Atom feed: {exc}")
 
@@ -655,9 +1016,14 @@ def main() -> int:
             if not in_atom and not in_import and not has_good_title:
                 unresolved.append(p)
         unresolved.sort(key=lambda x: (x["seeders"], x["regTime"]), reverse=True)
-        swarm_resolved = resolve_via_libtorrent(unresolved[:MAX_LOOKUP_CANDIDATES])
+        budget = 180 if len(existing_by_id) >= 1400 else METADATA_BUDGET_SECONDS
+        swarm_resolved = resolve_via_libtorrent(unresolved[:MAX_LOOKUP_CANDIDATES], budget)
+
+    oculus_by_pkg, oculus_by_name = load_oculusdb_index(output_root / "scripts" / "oculusdb_cache.json")
 
     games: list[dict[str, Any]] = []
+    cover_sources: dict[str, str] = {}
+    oculus_matched_ids: set[str] = set()
 
     for tid, p in pvc_map.items():
         gid = f"t-{tid}"
@@ -716,10 +1082,67 @@ def main() -> int:
             if len(tags) <= 1 and prev.get("tags"):
                 tags = prev.get("tags", tags)
             poster_url = prev.get("posterUrl", "")
-            screenshot_urls = prev.get("screenshotUrls", [])
+            screenshot_urls = prev.get("screenshotUrls", []) or []
 
         if not title:
             continue
+
+        # Extract packageName from `<package>.apk` torrent titles
+        if not package_name and title.lower().endswith(".apk"):
+            stem = title[:-4].strip()
+            if "." in stem and " " not in stem:
+                package_name = stem
+
+        # Known package overrides (QGO, 4XVR, SKYBOX, etc.)
+        for pv in normalize_package_variants(package_name):
+            if pv in KNOWN_PACKAGE_OVERRIDES:
+                ov_title, ov_cat = KNOWN_PACKAGE_OVERRIDES[pv]
+                title = ov_title
+                category = ov_cat
+                package_name = pv
+                break
+
+        # Enrich from OculusDB (1st pass: exact packageName, 2nd pass: normalized title)
+        oc_match = None
+        for pv in normalize_package_variants(package_name):
+            oc_match = oculus_by_pkg.get(pv)
+            if oc_match:
+                break
+        if oc_match is None:
+            key = normalize_match_key(title)
+            if len(key) >= 4:
+                oc_match = oculus_by_name.get(key)
+
+        if oc_match is not None:
+            oculus_matched_ids.add(gid)
+            title = oc_match["title"]
+            if oc_match["packageName"]:
+                package_name = oc_match["packageName"]
+            category = map_oculus_genres(oc_match["genres"], title)
+
+            extra_tags = list(tags)
+            if oc_match["publisher"] and len(oc_match["publisher"]) <= 24:
+                extra_tags.append(oc_match["publisher"])
+            hmds = oc_match["hmds"]
+            if "EUREKA" in hmds and "Quest 3" not in extra_tags:
+                extra_tags.append("Quest 3")
+            if "HOLLYWOOD" in hmds and "Quest 2" not in extra_tags:
+                extra_tags.append("Quest 2")
+            tags = list(dict.fromkeys(extra_tags))[:6]
+
+            oc_desc = oc_match["description"]
+            files_tail = extract_file_section(description)
+            if oc_desc and not has_real_store_description(description):
+                description = f"{oc_desc}\n\n{files_tail}".strip() if files_tail else oc_desc
+
+            if oc_match["img"]:
+                cover_sources[gid] = oc_match["img"]
+        else:
+            # Clean raw release noise from titles not in OculusDB (unless already clean Cyrillic/store title)
+            if title.lower().endswith(".apk") or re.search(r"-(VRP|VRLOC|NIF)\b|\bv\d{3,}\+", title, re.IGNORECASE):
+                title = strip_release_clutter(title)
+            if category == "VR-игры":
+                category = infer_category(title)
 
         if not description:
             description = f"VR-приложение / игра для Meta Quest. Размер раздачи: {p['sizeText']}."
@@ -748,7 +1171,21 @@ def main() -> int:
 
     games.sort(key=lambda g: (g.get("seeders", 0), g.get("updatedAt", ""), g.get("sizeBytes", 0)), reverse=True)
 
-    enrich_covers(games, output_root / "scripts" / "cover_cache.json", args.max_covers)
+    enrich_steam_and_sidequest(
+        games=games,
+        cover_sources=cover_sources,
+        oculus_matched_ids=oculus_matched_ids,
+        cache_path=output_root / "scripts" / "metadata_cache.json",
+        max_steam_details=args.max_steam_details,
+        max_sidequest=args.max_sidequest,
+    )
+
+    mirror_covers_to_repo(
+        games=games,
+        cover_sources=cover_sources,
+        covers_dir=output_root / "covers",
+        max_mirrors=args.max_mirror_covers,
+    )
 
     if not games:
         print("[sync] No named games resolved; keeping existing files.")
@@ -771,8 +1208,14 @@ def main() -> int:
         out_path.write_text(rendered, encoding="utf-8")
 
     with_covers = sum(1 for g in games if g.get("posterUrl"))
+    with_shots = sum(1 for g in games if g.get("screenshotUrls"))
+    with_rich_desc = sum(1 for g in games if has_real_store_description(g.get("description", "")))
     with_pkg = sum(1 for g in games if g.get("packageName"))
-    print(f"[sync] Wrote {len(games)} games ({with_covers} with covers, {with_pkg} with packageName) to {len(targets)} files.")
+    print(
+        f"[sync] Wrote {len(games)} games (covers={with_covers}, shots={with_shots}, "
+        f"storeDesc={with_rich_desc}, pkg={with_pkg}) to {len(targets)} files.",
+        flush=True,
+    )
     return 0
 
 

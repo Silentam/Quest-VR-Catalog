@@ -1,2 +1,3 @@
 __pycache__/
 *.pyc
+scripts/oculusdb_cache.json
