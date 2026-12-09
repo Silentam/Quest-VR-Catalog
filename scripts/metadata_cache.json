@@ -4178,6 +4178,22 @@
       "name": "UBOAT: The Silent Wolf",
       "coverUrl": "https://cdn.sidequestvr.com/file/2858593/473393526_1160931005781603_8306786787467203267_n.webp",
       "summary": "Immerse yourself in the epic world of UBOAT: The Silent Wolf and take on the role of a commander of a legendary World War II submarine. Experience an incredible story in the singleplayer STORY CAMPAIGN or lead a group of four friends in the COOPERATIVE MODE. Together, track down enemies to achieve success on the maritime battlefield and demonstrate the vessel's power!"
+    },
+    "steam": {
+      "found": true,
+      "appid": 1455390,
+      "name": "UBOAT: The Silent Wolf VR",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455390/header.jpg",
+      "shortDesc": "UBOAT: The Silent Wolf is an amazing combination of a role-playing game and a simulator, offering a deep and immersive experience, allowing you to feel like a real submarine captain during World War II.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455390/ss_af94131fc647705be7ee12a4a1184ce88a093151.600x338.jpg?t=1718819567",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455390/ss_3a2bb082c1fb54770c0833d55eb6903cdb55710d.600x338.jpg?t=1718819567",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455390/ss_1e0f2cb9a6df2e71fa87e135973ad0b857c8ca9d.600x338.jpg?t=1718819567",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1455390/ss_3aed5f47660ae88ac6c51792f8c2d88386148aec.600x338.jpg?t=1718819567"
+      ],
+      "genres": [
+        "Симуляторы"
+      ]
     }
   },
   "t-6530309": {
@@ -4209,6 +4225,9 @@
   },
   "t-6300109": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
@@ -4384,6 +4403,9 @@
       "name": "Face Your Fears 2",
       "coverUrl": "https://cdn.sidequestvr.com/file/2859574/38982701_362127097744056_3316571980739641344_n.webp",
       "summary": "You asked for it! Now you can jump right into the scares...try quickplay for shareable screams."
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6069150": {
@@ -4553,6 +4575,9 @@
   "t-6689527": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6566647": {
@@ -4678,6 +4703,9 @@
       "name": "World War Toons: Tank Arena VR",
       "coverUrl": "https://cdn.sidequestvr.com/file/2859443/38974919_378881361780128_8545656356503910474_n.webp",
       "summary": "World War Toons: Tank Arena VR is a multiplayer virtual reality game that puts players behind the controls of a tank and into the heat of battle. This game offers an immersive experience with intuitive controls, engaging and fun graphics."
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6529757": {
@@ -7109,6 +7137,9 @@
   "t-6263158": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6284108": {
@@ -7210,6 +7241,9 @@
   "t-6451075": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6349719": {
@@ -7239,20 +7273,32 @@
   "t-6176743": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6151343": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
   "t-6149045": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6567005": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
@@ -7275,15 +7321,24 @@
   "t-6623016": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6454405": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6681414": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
@@ -7314,6 +7369,9 @@
   "t-6648839": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6639052": {
@@ -7338,25 +7396,40 @@
   "t-6452780": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6257859": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
   "t-6264157": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6487297": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6287810": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
@@ -7374,10 +7447,16 @@
   "t-6255157": {
     "sidequest": {
       "found": false
+    },
+    "steam": {
+      "found": false
     }
   },
   "t-6141766": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
@@ -7391,6 +7470,9 @@
   },
   "t-6171112": {
     "sidequest": {
+      "found": false
+    },
+    "steam": {
       "found": false
     }
   },
@@ -19750,6 +19832,1646 @@
         "Бесплатные",
         "Образование",
         "Обучение работе с ПО"
+      ]
+    }
+  },
+  "t-6650489": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6582885": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6562270": {
+    "steam": {
+      "found": true,
+      "appid": 2073880,
+      "name": "The Burst",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073880/header.jpg",
+      "shortDesc": "The Burst это динамичный VR шутер. Играйте за оперативника и свергните деспотичного главаря влиятельной группировки головорезов. Восстановите порядок на планете-колонии лучшим доступным способом — насилием.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073880/ss_24737daf83ed0d93897d411e774e0d1493316552.600x338.jpg?t=1723136566",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073880/ss_80ff225ef5c77da3a5d3eefdda0488d1ae6ed5c0.600x338.jpg?t=1723136566",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073880/ss_fca7c064f4a1ee96bdaad0b94f016f43ddb52087.600x338.jpg?t=1723136566",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2073880/ss_d3eca544976b47d100bc0c5e0be142114674c404.600x338.jpg?t=1723136566"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6286637": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6445894": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6278610": {
+    "steam": {
+      "found": true,
+      "appid": 1502080,
+      "name": "ALTDEUS: Beyond Chronos",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/header.jpg",
+      "shortDesc": "A sci-fi adventure full of robot battles, pop music, and emotion. Featuring one of the largest branching storylines ever in a VR game with 15-20 hours of gameplay, Altdeus will place you in the shoes of Chloe, a pilot in humanity's forces fighting massive hostile organisms known as the Meteora.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_501ea2c58b1dbb715feefa351c3f985a95bf5d7c.600x338.jpg?t=1729483513",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_0fe65e6555246d3f3069dcf4e189fdab860bc746.600x338.jpg?t=1729483513",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_1c340be6a57e5acb7a44089c93591d596ddab2a3.600x338.jpg?t=1729483513",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_720e5867e6d777ca20d1a19b5a579f81607f84bd.600x338.jpg?t=1729483513"
+      ],
+      "genres": [
+        "Приключенческие игры"
+      ]
+    }
+  },
+  "t-6637902": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6512072": {
+    "steam": {
+      "found": true,
+      "appid": 2508100,
+      "name": "Block Buster",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2508100/header.jpg",
+      "shortDesc": "Destroy cities with your bare hands! Toss tanks! Grab – and eat – people! This is Block Buster, the game where YOU are the Kaiju. It’s all about raw destruction – and a healthy helping of cosplay in this arcade action scavenger hunt. Pick from five monsters to destroy cities across the globe.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2508100/ss_0c6aceb59e3c57a0116815d24696b838d514e9e5.600x338.jpg?t=1704294798",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2508100/ss_55cc5918e029d4c1fc029b2f5b743e7f96ec7483.600x338.jpg?t=1704294798",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2508100/ss_5d3358cfc6d98fc15614efe203f76dc480c00d5b.600x338.jpg?t=1704294798",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2508100/ss_9847e3a596858f2bb8704052460546625a2f8db9.600x338.jpg?t=1704294798"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6449368": {
+    "steam": {
+      "found": true,
+      "appid": 1588610,
+      "name": "Beers and Boomerangs",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588610/header.jpg",
+      "shortDesc": "Игра в виртуальной реальности, где вам предстоит метать бумеранги в кенгуру, пытающихся украсть ваше пиво! Готовьте и подавайте напитки друзьям, но не забывайте защищать свой барбекю от этих назойливых кенгуру!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588610/ss_a609918303e4c484fbd447afc78bd94033806954.600x338.jpg?t=1796232160",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588610/ss_83bc5f04ead87154b3fb62abc5df3a8dc23e07fd.600x338.jpg?t=1796232160",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588610/ss_8c9801cbd1bab3e4364f5dd3a963d7af69aa6008.600x338.jpg?t=1796232160",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1588610/ss_86fb15d73f9066b1be9c286e6555c2d9e246b756.600x338.jpg?t=1796232160"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди",
+        "Симуляторы",
+        "Спорт"
+      ]
+    }
+  },
+  "t-6141679": {
+    "steam": {
+      "found": true,
+      "appid": 1575810,
+      "name": "Wander Stars",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1575810/header.jpg",
+      "shortDesc": "Unleash custom attacks by combining words in this Super! Anime! Turn-Based! RPG! Collect all 200 words, earn Pep Ups from honorable victories and become a Kiai master. Befriend your rivals, uncover dark mysteries, and seek out the pieces of the Wanderstar map in a wild race across the universe.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1575810/13ba1d15d5ba2e6df34ab73287e1863ee75d1a58/ss_13ba1d15d5ba2e6df34ab73287e1863ee75d1a58.600x338.jpg?t=1787010482",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1575810/3714285004e1eb3d786ab7da9eaa68bff7660f9b/ss_3714285004e1eb3d786ab7da9eaa68bff7660f9b.600x338.jpg?t=1787010482",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1575810/07111f5880bbfa25f1e33feb11d86522195450bc/ss_07111f5880bbfa25f1e33feb11d86522195450bc.600x338.jpg?t=1787010482",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1575810/647de2aaf904ccc23d3b900a77e0179bf93def27/ss_647de2aaf904ccc23d3b900a77e0179bf93def27.600x338.jpg?t=1787010482"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры"
+      ]
+    }
+  },
+  "t-6430831": {
+    "steam": {
+      "found": true,
+      "appid": 1647200,
+      "name": "BEAT ARENA",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647200/header.jpg",
+      "shortDesc": "Strum, strike, and jam away! Liven up your VR gig! Perform on stage in a band as a pianist, a guitarist, a bassist or a drummer, all in VR! Grab your friends' play data and enjoy a VR jam session together! Perform your favorite songs from the BEMANI series in VR!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647200/ss_f8cdfb6950c80242eab96b12a9d3e60a601ef560.600x338.jpg?t=1779203692",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647200/ss_c874b7ce7f47de98babbc03e6d26630844d862fb.600x338.jpg?t=1779203692",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647200/ss_1732397f2649d5f3cdd595af414d71636d48f377.600x338.jpg?t=1779203692",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1647200/ss_fd5b167fc6a6f78ac05f1dfb5f8ba42c5ecf8f42.600x338.jpg?t=1779203692"
+      ],
+      "genres": [
+        "Казуальные игры"
+      ]
+    }
+  },
+  "t-6567789": {
+    "steam": {
+      "found": true,
+      "appid": 1456280,
+      "name": "Battle Arena VR",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1456280/header.jpg",
+      "shortDesc": "Battle Arena VR is a multiplayer arena shooter, where you are automatically matched with opponents. Challenge yourself, challenge everyone in a deathmatch Battle Arena!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1456280/ss_aa7abcb46d644ed9694af3e7e3892ba94743bfe4.600x338.jpg?t=1610639294",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1456280/ss_fdbbc9e3a0a8c5f62616690d11822277c701ea9c.600x338.jpg?t=1610639294",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1456280/ss_817bfb491bf041c56493613cde3b7fa6d8607ed7.600x338.jpg?t=1610639294",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1456280/ss_e853f3c8be67c6bf9da5377f1062d743bbb5ed33.600x338.jpg?t=1610639294"
+      ],
+      "genres": [
+        "Экшены"
+      ]
+    }
+  },
+  "t-6442084": {
+    "steam": {
+      "found": true,
+      "appid": 1670010,
+      "name": "Inverse Evolver",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1670010/header.jpg",
+      "shortDesc": "Inverse Evolver is a side-scrolling action that combines roguelike mechanics. Explore different dungeons; use diverse items to form powerful combos, and beat ferocious beasts and bosses.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1670010/ss_56c47b548ff7ebf03ba52984c1593f2cc0d6b80d.600x338.jpg?t=1641979965",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1670010/ss_24dee21944ddd8fbb7559920ec151a7cd314b625.600x338.jpg?t=1641979965",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1670010/ss_6d5135dd04c31f0dcfd91a66e9f06f1af954ce85.600x338.jpg?t=1641979965",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1670010/ss_08002af5b4594df0f097231d13d63c7bdf2269e0.600x338.jpg?t=1641979965"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Ранний доступ"
+      ]
+    }
+  },
+  "t-6569544": {
+    "steam": {
+      "found": true,
+      "appid": 2344740,
+      "name": "e-act Catcher for Akpala",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344740/header.jpg",
+      "shortDesc": "This software, used from a PC, captures 'Akpala' players' VR gameplay in real time. Record battles and stream movie-like videos, thanks to expressive players. It offers up to 12 cameras, including fixed and overhead tracking ones, for innovative broadcasting with e-act Catcher",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344740/ss_5d29ba9cb197a0a7d16a52a709f06a3f891d72d1.600x338.jpg?t=1725967302",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344740/ss_90ea74052967a801601e4368491071e464617970.600x338.jpg?t=1725967302",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344740/ss_f329b94db633ed3ed2bdd9043d2e5b2b3d19dcc9.600x338.jpg?t=1725967302",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2344740/ss_38cdd4f39c828ff140aa12e822a1ba9d5b0facfd.600x338.jpg?t=1725967302"
+      ],
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Бесплатные"
+      ]
+    }
+  },
+  "t-6448912": {
+    "steam": {
+      "found": true,
+      "appid": 2730240,
+      "name": "Block Hunter",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2730240/header.jpg",
+      "shortDesc": "Block Hunter is a music rhythm game that combines party game, online and local competitions, and maybe rogue-lite genes.hope you guys enjoy it !",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2730240/ss_5428a7ece3b0bc8e3b743a05197d03ae278b6fcb.600x338.jpg?t=1709944826",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2730240/ss_d38a9950ab9e8149a12904a20589b64ff73befb7.600x338.jpg?t=1709944826",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2730240/ss_872c6e9256928c15ae1ff1c6ade8e5a512d60bf3.600x338.jpg?t=1709944826",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2730240/ss_fd5e5a9cb5fe5e4cf837b3edc0283024171f27a4.600x338.jpg?t=1709944826"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Ролевые игры"
+      ]
+    }
+  },
+  "t-6572504": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6651818": {
+    "steam": {
+      "found": true,
+      "appid": 1502080,
+      "name": "ALTDEUS: Beyond Chronos",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/header.jpg",
+      "shortDesc": "A sci-fi adventure full of robot battles, pop music, and emotion. Featuring one of the largest branching storylines ever in a VR game with 15-20 hours of gameplay, Altdeus will place you in the shoes of Chloe, a pilot in humanity's forces fighting massive hostile organisms known as the Meteora.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_501ea2c58b1dbb715feefa351c3f985a95bf5d7c.600x338.jpg?t=1729483513",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_0fe65e6555246d3f3069dcf4e189fdab860bc746.600x338.jpg?t=1729483513",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_1c340be6a57e5acb7a44089c93591d596ddab2a3.600x338.jpg?t=1729483513",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1502080/ss_720e5867e6d777ca20d1a19b5a579f81607f84bd.600x338.jpg?t=1729483513"
+      ],
+      "genres": [
+        "Приключенческие игры"
+      ]
+    }
+  },
+  "t-6566651": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6593612": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6660865": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6567001": {
+    "steam": {
+      "found": true,
+      "appid": 412740,
+      "name": "Audioshield",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412740/header.jpg",
+      "shortDesc": "Block the beats! Audioshield puts you at the point of impact for every hit in your songs. Block incoming orbs with your shields and feel the music. Works with any song!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412740/ss_814eaed78e8ffc6453619333b3230e9b0f80103a.600x338.jpg?t=1568409238",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412740/ss_a5e5620dc467e0239bb2e2919a15e1484f3e5797.600x338.jpg?t=1568409238",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412740/ss_3b7b56e33ae42fa333422a55534c039d16bdf172.600x338.jpg?t=1568409238",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/412740/ss_b54b60a4c9ac1fcb6ff2c67c0c634fab1ba8eebe.600x338.jpg?t=1568409238"
+      ],
+      "genres": [
+        "Инди"
+      ]
+    }
+  },
+  "t-6593604": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6589007": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6547462": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6507614": {
+    "steam": {
+      "found": true,
+      "appid": 3774950,
+      "name": "100 Cats Lost In Space Find & Color",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3774950/header.jpg",
+      "shortDesc": "В каждой из 20 нарисованных от руки карт галактики прячутся 100 очаровательных котиков! От долины динозавров до ледяного мира, от космического цирка до пицца-планет — исследуйте каждый уголок, находите котиков и раскрашивайте сцены по номерам или свободно. Можно играть вместе с другом!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3774950/8795bf10bbe89d841be782b6f395a71f8ded9f3b/ss_8795bf10bbe89d841be782b6f395a71f8ded9f3b.600x338.jpg?t=1795190902",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3774950/7b6e271c1bb4f31b8331c39d49cc7f5ce5d08c00/ss_7b6e271c1bb4f31b8331c39d49cc7f5ce5d08c00.600x338.jpg?t=1795190902",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3774950/53b9811a7a2c00c9dd228cd3b7b7bdd845ca4049/ss_53b9811a7a2c00c9dd228cd3b7b7bdd845ca4049.600x338.jpg?t=1795190902",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3774950/aa77b16d3469dc4600093b6e76d10fe3554a6239/ss_aa77b16d3469dc4600093b6e76d10fe3554a6239.600x338.jpg?t=1795190902"
+      ],
+      "genres": [
+        "Казуальные игры"
+      ]
+    }
+  },
+  "t-6553736": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6674212": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6506402": {
+    "steam": {
+      "found": true,
+      "appid": 1133590,
+      "name": "Stilt Fella",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1133590/header.jpg",
+      "shortDesc": "В этой сложнейшей аркадной игре, основанной на физике, тебе предстоит обходить препятствия на ходулях. Поддерживается русский язык!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1133590/ss_1009dca712657639468a420730ab7c0b1f072fe5.600x338.jpg?t=1729860681",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1133590/ss_0eb7d12532811307d5177a3824bb385eba206ef8.600x338.jpg?t=1729860681",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1133590/ss_93bc96595f4d2f7aeddd72ea1034b64464277245.600x338.jpg?t=1729860681",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1133590/ss_319a5998a88220e252481d7815f98beeb1948429.600x338.jpg?t=1729860681"
+      ],
+      "genres": [
+        "Инди",
+        "Симуляторы",
+        "Спорт"
+      ]
+    }
+  },
+  "t-6452662": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6672487": {
+    "steam": {
+      "found": true,
+      "appid": 593250,
+      "name": "Voxel Shot VR",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/593250/header.jpg",
+      "shortDesc": "Shoot Voxel zombies in VR! Utilize an arsenal of weapons to eliminate the approaching brain-hungry zombies. Don't be fooled by their cute appearance! Resilient zombies, helicopters and huge bosses are closing in to seal your doom. Can you survive the Voxzombocalypse?",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/593250/ss_433233e785533cdab288a970e50bb3f723656fc8.600x338.jpg?t=1519209338",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/593250/ss_264fafa90af3ff190f6c261e99820d2a1dbdd4a9.600x338.jpg?t=1519209338",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/593250/ss_8b8d03b1975a2654b871a75fdb96e81d27484e58.600x338.jpg?t=1519209338",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/593250/ss_c7d67be5f402440e4574f016086cc28bb9225113.600x338.jpg?t=1519209338"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6664595": {
+    "steam": {
+      "found": true,
+      "appid": 3673150,
+      "name": "Казино и слоты: Slottist",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3673150/header.jpg",
+      "shortDesc": "Откройте для себя лучшие в мире слот-игры! Играйте в слоты с уникальными игровыми механиками, пройдите захватывающие мини-игры и станьте профи в казино!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3673150/58b28eb334b833bd1000060151545295648efc6d/ss_58b28eb334b833bd1000060151545295648efc6d.600x338.jpg?t=1790323198",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3673150/8cd6b86f0ee2431cb601433d40cdac21e62c93c6/ss_8cd6b86f0ee2431cb601433d40cdac21e62c93c6.600x338.jpg?t=1790323198",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3673150/94ad2ddd01f38d6aae9e8020cb370332d585cdfd/ss_94ad2ddd01f38d6aae9e8020cb370332d585cdfd.600x338.jpg?t=1790323198",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3673150/1318dd9f6e0d203d6bd36465220392480a3a8bd1/ss_1318dd9f6e0d203d6bd36465220392480a3a8bd1.600x338.jpg?t=1790323198"
+      ],
+      "genres": [
+        "Казуальные игры",
+        "Многопользовательские игры",
+        "Симуляторы",
+        "Спорт",
+        "Стратегии",
+        "Бесплатные"
+      ]
+    }
+  },
+  "t-6518721": {
+    "steam": {
+      "found": true,
+      "appid": 2978670,
+      "name": "Chaos Magus",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2978670/header.jpg",
+      "shortDesc": "Dive into Chaos Magus, where you blend spellcasting with sword fighting.Craft 200 spells with a intuitive and deeply satisfying magic system.Tackle over 100 unique enemies with strategic combat where every choice matters. Experience an immersive VR adventure like no other!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2978670/ss_4344c27c3cacee63551bfb2f16f9b57658531e04.600x338.jpg?t=1729672121",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2978670/ss_1e6dbc7b5c9fe2c577da36b2d3385be28c28da4f.600x338.jpg?t=1729672121",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2978670/ss_434bee0027e57fd05a625a08de297766bfb7c000.600x338.jpg?t=1729672121",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2978670/ss_c98ee5478236dab04397ef1361feebe5b99c0556.600x338.jpg?t=1729672121"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Ролевые игры"
+      ]
+    }
+  },
+  "t-6651807": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6530841": {
+    "steam": {
+      "found": true,
+      "appid": 1418430,
+      "name": "Zombie Bar Simulator",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1418430/header.jpg",
+      "shortDesc": "🍹 Вы – бармен в «Зомби-бар». Ваша задача – подавать ужасно вкусные кровавые коктейли, смешивать которые можно 3 способами. 🍹",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1418430/ss_2b27cfbb2e1c5bcc04c7b36d04c8d0e6f8061f0b.600x338.jpg?t=1706613663",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1418430/ss_ad295a3d631cf327bf47f34b5c434ccfda1f347b.600x338.jpg?t=1706613663",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1418430/ss_8c92779b0c7ee26d59b42c1ae1534deaad352a16.600x338.jpg?t=1706613663",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1418430/ss_418897f5d042d934ccb224b15433aeb4f24f63c7.600x338.jpg?t=1706613663"
+      ],
+      "genres": [
+        "Инди",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6564722": {
+    "steam": {
+      "found": true,
+      "appid": 1192410,
+      "name": "Room Escape '1053'",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1192410/header.jpg",
+      "shortDesc": "Solve the quest, Get out of the HouseHorror Room Escape VR Adventure Game You are going to be a famous BJ, get the key.If you can't solve that quest, you are going to stay that creepy house forever.I wish you couldn't go inside...",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1192410/ss_8232cfea5bf4804f8923905e609fec38e5a0a1f8.600x338.jpg?t=1585001084",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1192410/ss_e01de2af7e11d5f8a6f262588182a7fcbbb75be8.600x338.jpg?t=1585001084",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1192410/ss_e22e8f4d2d1fd81ad93e66450cc03fa1c97312e0.600x338.jpg?t=1585001084",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1192410/ss_a20ee5d53c58887226434e96e18fbc082a1bbb3b.600x338.jpg?t=1585001084"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры"
+      ]
+    }
+  },
+  "t-6637607": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6565448": {
+    "steam": {
+      "found": true,
+      "appid": 3063420,
+      "name": "Coffee Quest VR",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3063420/header.jpg",
+      "shortDesc": "The ultimate coffee shop simulator where you become a professional barista",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3063420/ss_15c7332a7ea8305d99cc8e6fa84351389bce0b30.600x338.jpg?t=1730966164",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3063420/ss_2847f7582e87bd811507528e1c60e4d0710743d7.600x338.jpg?t=1730966164",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3063420/ss_d0eda6132bf80e4bb2a5c332a370bba87af26fb3.600x338.jpg?t=1730966164",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3063420/ss_10ab371d22b04cc1ed3cd29313af50e03ba09bbf.600x338.jpg?t=1730966164"
+      ],
+      "genres": [
+        "Инди",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6607707": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6485834": {
+    "steam": {
+      "found": true,
+      "appid": 2635290,
+      "name": "TaskTwist",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2635290/header.jpg",
+      "shortDesc": "Bored with regular chores? In the VR simulation game TaskTwist, even cleaning can become a shocking adventure! Dive in and see if you can conquer the house without getting zapped!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2635290/69c91a1701b9050bbe5f988f59be46641a51ced7/ss_69c91a1701b9050bbe5f988f59be46641a51ced7.600x338.jpg?t=1746011903",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2635290/12f7fa7282fdf55741af7d7fba3a281b77553c30/ss_12f7fa7282fdf55741af7d7fba3a281b77553c30.600x338.jpg?t=1746011903",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2635290/9e185eff6d1daf5892b96a9c96ccea9edbee945d/ss_9e185eff6d1daf5892b96a9c96ccea9edbee945d.600x338.jpg?t=1746011903",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2635290/8062b20b61ca056e0a0ba7ff54acdc82b6248e24/ss_8062b20b61ca056e0a0ba7ff54acdc82b6248e24.600x338.jpg?t=1746011903"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6559390": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6608352": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6538801": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6608815": {
+    "steam": {
+      "found": true,
+      "appid": 3037000,
+      "name": "Arthur Owl's Word Block",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3037000/header.jpg",
+      "shortDesc": "Meet Arthur Owl and his clever game Word Block. With around 200 included puzzles and even more in downloadable packs, you'll have plenty to do! If you're addicted to games like Wordle and love VR, this is for you!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3037000/ss_7bc2885b44fde10ebdef0a8799b575b724db951d.600x338.jpg?t=1745497573",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3037000/ss_a48905124518a771661b54ed05f86977ac4df31a.600x338.jpg?t=1745497573",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3037000/ss_707c7b57677354e40059650ecc98b1c442b994b9.600x338.jpg?t=1745497573",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3037000/ss_aba4fa9bc24d4d94b10fe1d98899d352045f86d3.600x338.jpg?t=1745497573"
+      ],
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Бесплатные"
+      ]
+    }
+  },
+  "t-6608845": {
+    "steam": {
+      "found": true,
+      "appid": 2626090,
+      "name": "Kill Ball",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2626090/header.jpg",
+      "shortDesc": "Battle against your friends and loved ones in Kill Ball! Score a goal and get an explosive bullet to kill your opponent. The first player to reach three kills wins the game and all the glory.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2626090/ss_90ee151bc4ec89d7cd7cac6443d4da9374976e6b.600x338.jpg?t=1739411131",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2626090/ss_0de4d1019dcce47d7402110974f7234ee90bd413.600x338.jpg?t=1739411131",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2626090/ss_5364dc542f3f41d0d4331e223cf2244f9c224304.600x338.jpg?t=1739411131",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2626090/ss_857c9b9bd26ff83c0bb8e6958c6875b7d9ec0b71.600x338.jpg?t=1739411131"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди",
+        "Спорт"
+      ]
+    }
+  },
+  "t-6497902": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6595598": {
+    "steam": {
+      "found": true,
+      "appid": 1285430,
+      "name": "The Link",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285430/header.jpg",
+      "shortDesc": "This application lets you use a webcam and a microphone to play any game with real-world movements and voice commands.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285430/c7a8ccc43e2e626e4a95af17101352d234165954/ss_c7a8ccc43e2e626e4a95af17101352d234165954.600x338.jpg?t=1761071436",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285430/ss_785c4760a560558b7777823f094fecbfe15eed2b.600x338.jpg?t=1761071436",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285430/ss_941a40a091d348c1f63cceb1966bf9fe15615ad7.600x338.jpg?t=1761071436",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1285430/ss_88e4457d6fbc621b8692d6f918a3bbd54238a264.600x338.jpg?t=1761071436"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди",
+        "Гонки",
+        "Утилиты",
+        "Разработка игр",
+        "Ранний доступ"
+      ]
+    }
+  },
+  "t-6595597": {
+    "steam": {
+      "found": true,
+      "appid": 345140,
+      "name": "Crystal Rift",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345140/header.jpg",
+      "shortDesc": "A grid-based dungeon-crawler, in classic first person perspective.An experiential horror challenge game that takes the player through a series of increasingly mysterious locations. Comes with Full Dungeon Editor. Designed with full Virtual Reality support for the HTC Vive and Oculus Rift.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345140/ss_2cfb5574130369551b2608982cbd0519ffb86d24.600x338.jpg?t=1793784527",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345140/ss_e249cdd3eac3012d4f0cc9f37c738b86b297aad5.600x338.jpg?t=1793784527",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345140/ss_b93b1b01d47b286106b050e0d235c12a4b27d643.600x338.jpg?t=1793784527",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/345140/ss_e0a756af4f6031761a20b3809a928a8df8717463.600x338.jpg?t=1793784527"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6448412": {
+    "steam": {
+      "found": true,
+      "appid": 1501820,
+      "name": "Ziggy's Cosmic Adventures",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1501820/header.jpg",
+      "shortDesc": "Ziggy's Cosmic Adventures is a VR cockpit game combining ship management with action-arcade combat. You play as a bounty hunter with possibly questionable morals, currently in possession of a little alien that you may or may not have stolen from the evil Empire. Do you have what it takes to survive?",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1501820/ss_15606c48ef1508f7384953435ff823d2b8bed1d5.600x338.jpg?t=1719160406",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1501820/ss_db584a97b2c3b1d529b31d913afd268245269cee.600x338.jpg?t=1719160406",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1501820/ss_1749dd2b5e2c11601481267bed9524fa642de0f1.600x338.jpg?t=1719160406",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1501820/ss_6427fd73a75d05851fe84694ed11f6175e5dc975.600x338.jpg?t=1719160406"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6593599": {
+    "steam": {
+      "found": true,
+      "appid": 1384320,
+      "name": "Grapple Tournament",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384320/header.jpg",
+      "shortDesc": "Grapple Tournament is a VR Grappling Hook Shooter with 3D movement freedom, fast-paced vertical combat and dual wieldable multifunctional weapons. Now Free-To-Play!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384320/ss_7239cedad6256a6bc705345a61847e720c0c3886.600x338.jpg?t=1724761783",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384320/ss_1f12e7083c798824740d5cdd2168248629bd5caa.600x338.jpg?t=1724761783",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384320/ss_d74a35ba550e2d01710ef48a5433287e52c31649.600x338.jpg?t=1724761783",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1384320/ss_0a73dc7673ee51dd8bf0f9718f67879955691609.600x338.jpg?t=1724761783"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6567011": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6588169": {
+    "steam": {
+      "found": true,
+      "appid": 1093760,
+      "name": "Shogun's Empire: Hex Commander",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1093760/header.jpg",
+      "shortDesc": "Проведите свой клан сквозь войны за власть, станьте сёгуном и правьте Японией. Shogun’s Empire: Hex Commander — многогранная пошаговая стратегия, включающая множество игровых механик.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1093760/ss_f446435815050e4db4f71d63aee317141bd9fc92.600x338.jpg?t=1762247337",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1093760/ss_55de078abe83b46f60273ac0f06e7ccdafcb4d20.600x338.jpg?t=1762247337",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1093760/ss_16ef5cc64b0cf9df013fbc92be718f0e028abccf.600x338.jpg?t=1762247337",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1093760/ss_fb3f861a617acb4be0c97f965516a8645a7c2dee.600x338.jpg?t=1762247337"
+      ],
+      "genres": [
+        "Инди",
+        "Стратегии"
+      ]
+    }
+  },
+  "t-6558431": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6591484": {
+    "steam": {
+      "found": true,
+      "appid": 5441990,
+      "name": "Floor Show: Game Show Roguelike",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5441990/header.jpg",
+      "shortDesc": "Пошаговый рогалик в живом телевизионном шоу. Вы участник. Толкайте соперников на шипы, в лаву и на бочки, чтобы набирать хайп, то есть опыт. Подписывайте контракты со спонсорами и встречайтесь с соперниками, рождёнными тем, что убило вас в прошлый раз.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5441990/6f209b43f716f7bbb23fb72c26c70d48f5620832/ss_6f209b43f716f7bbb23fb72c26c70d48f5620832.600x338.jpg?t=1796150379",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5441990/54a8664b3464fa14362a0768489273cbef376fa1/ss_54a8664b3464fa14362a0768489273cbef376fa1.600x338.jpg?t=1796150379",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5441990/80466584bbda25282bc182f0f804555be9c5f075/ss_80466584bbda25282bc182f0f804555be9c5f075.600x338.jpg?t=1796150379",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5441990/8f09d879e18c2e3198fa4cf5d643d64b686e27bc/ss_8f09d879e18c2e3198fa4cf5d643d64b686e27bc.600x338.jpg?t=1796150379"
+      ],
+      "genres": [
+        "Инди",
+        "Ролевые игры"
+      ]
+    }
+  },
+  "t-6575908": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6577775": {
+    "steam": {
+      "found": true,
+      "appid": 2842970,
+      "name": "ZDSS: Zombie Drone Survival Show",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842970/header.jpg",
+      "shortDesc": "Экшен-рогалик в жанре bullet heaven, где клонов-зомби убивают ради развлечения публики в телешоу. Управляйте боевыми дронами, устанавливайте смертоносные ловушки, собирайте разрушительные комбинации вооружения и открывайте мощные синергии, сражаясь за выживание на арене, залитой кровью.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842970/773473eeaf1ea10b5df3c8e941bbd83624a0e2a1/ss_773473eeaf1ea10b5df3c8e941bbd83624a0e2a1.600x338.jpg?t=1796397152",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842970/cd0634f1f4a9c285a70151d0f658338c6f113b2f/ss_cd0634f1f4a9c285a70151d0f658338c6f113b2f.600x338.jpg?t=1796397152",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842970/cb4f0f0212900110b2998340fd33d57086d8a187/ss_cb4f0f0212900110b2998340fd33d57086d8a187.600x338.jpg?t=1796397152",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2842970/10fd218719241ac9a92c7f9d6ea46def9573f3b6/ss_10fd218719241ac9a92c7f9d6ea46def9573f3b6.600x338.jpg?t=1796397152"
+      ],
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Ролевые игры",
+        "Стратегии"
+      ]
+    }
+  },
+  "t-6572391": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6569813": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6444571": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6574386": {
+    "steam": {
+      "found": true,
+      "appid": 2473400,
+      "name": "Void Ninja",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2473400/header.jpg",
+      "shortDesc": "Action Platformer x Runner x Unique \"Jinba Ittai\" locomotion. Targets are plenty, obstacles—sudden. Non-Stop-Nuclear-Deadly-Katana-Action-Thunder-Turbo. Just check it out!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2473400/ss_2c36c80e7ec7132afc578fa9bc2ddf30e9f4f972.600x338.jpg?t=1731407372",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2473400/ss_7dc59edcf2d166ebdff8f2d3eb312623a8dec575.600x338.jpg?t=1731407372",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2473400/ss_71e2786cef0cf10ce9ad2ab5cd056cc6f72bc7d1.600x338.jpg?t=1731407372",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2473400/ss_52a171d72e718b250388520571417cc8edfec3c3.600x338.jpg?t=1731407372"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди",
+        "Ранний доступ"
+      ]
+    }
+  },
+  "t-6567912": {
+    "steam": {
+      "found": true,
+      "appid": 2347170,
+      "name": "Time Titans VR Demo",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2347170/header.jpg",
+      "shortDesc": "",
+      "screenshots": [],
+      "genres": []
+    }
+  },
+  "t-6558984": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6477885": {
+    "steam": {
+      "found": true,
+      "appid": 2501980,
+      "name": "Towers and Powers",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2501980/header.jpg",
+      "shortDesc": "Пришло время быть богом! Спасите своих людей и защитите их острова от порабощения силами хаоса в этой тактической VR игре в жанре Tower Defense.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2501980/ss_b804f00107c5f50f4c7bde44065855cd6b2a4b0a.600x338.jpg?t=1724326854",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2501980/ss_92039dfca0fd05292987d42616b19943a9d9c005.600x338.jpg?t=1724326854",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2501980/ss_653d83609da4e5f692e539ee7a3970db952f2bc4.600x338.jpg?t=1724326854",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2501980/ss_aa87292b78704be5382f9f87c2752c042d9cd0bf.600x338.jpg?t=1724326854"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Стратегии"
+      ]
+    }
+  },
+  "t-6554839": {
+    "steam": {
+      "found": true,
+      "appid": 2183370,
+      "name": "Survival Shot",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183370/header.jpg",
+      "shortDesc": "SURVIVAL SHOT designed for VR, Zombie apocalypse set for lone survivors. Uncover a sinister plan that takes survivors through Bridge/Town survival & Zombie Run. Be ready to cast undead into hell. Armed weapons with real-life movements to explore a post apocalyptic world in VR.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183370/ss_a6de241c2792ed2e29b8c616debfcdf753c0cda3.600x338.jpg?t=1671776842",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183370/ss_0a8d65652a92632a273a543ddaa93ee42b0469d1.600x338.jpg?t=1671776842",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183370/ss_da4a0beeee25c678952b465ddc0bc4a1b8478e5a.600x338.jpg?t=1671776842",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2183370/ss_be2d9fd7de07dcd8808534939d047f3502843436.600x338.jpg?t=1671776842"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6552131": {
+    "steam": {
+      "found": true,
+      "appid": 4338750,
+      "name": "Stack Order",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4338750/header.jpg",
+      "shortDesc": "Stack Order is an enigmatic deckbuilding adventure. Engage in tense one-on-one card duels, use strategy to stack up synergies, and uncover the source of the corruption spreading over this mysterious, handcrafted world.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4338750/686ef289103b308e3ce2dd1e069b9de54aaea3b6/ss_686ef289103b308e3ce2dd1e069b9de54aaea3b6.600x338.jpg?t=1793959097",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4338750/7ad56ace0b47ef628f5c4e7ab648fd3bc3aced9c/ss_7ad56ace0b47ef628f5c4e7ab648fd3bc3aced9c.600x338.jpg?t=1793959097",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4338750/fb03bf5d3f0620c36cd649afd1083a4c1fb243fa/ss_fb03bf5d3f0620c36cd649afd1083a4c1fb243fa.600x338.jpg?t=1793959097",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4338750/44f9dbffbab6f7896e0d44a4f788e7fd4d4f00f0/ss_44f9dbffbab6f7896e0d44a4f788e7fd4d4f00f0.600x338.jpg?t=1793959097"
+      ],
+      "genres": [
+        "Инди",
+        "Стратегии"
+      ]
+    }
+  },
+  "t-6517916": {
+    "steam": {
+      "found": true,
+      "appid": 2237740,
+      "name": "SOUL COVENANT",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2237740/header.jpg",
+      "shortDesc": "The moving experience of a story of life told through death.A VR Tactical Action game experience with a high level of immersion, where the player will be one with the protagonist and take on a battle for the fate of the world.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2237740/ss_2029c931da1552a584649ec0ca6914de6c326fc6.600x338.jpg?t=1729495743",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2237740/ss_2d932480ea09e0197baab7563c41183c85f719d3.600x338.jpg?t=1729495743",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2237740/ss_0659956dd0559d38d42898b695ead92937440136.600x338.jpg?t=1729495743",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2237740/ss_8709045dda429b0514f564d507861cffd2d909e4.600x338.jpg?t=1729495743"
+      ],
+      "genres": [
+        "Экшены"
+      ]
+    }
+  },
+  "t-6549779": {
+    "steam": {
+      "found": true,
+      "appid": 1345820,
+      "name": "Ragnarock",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1345820/header.jpg",
+      "shortDesc": "Приведите свой корабль викингов к победе в этой ритм-игре! Бейте в барабаны под звуки эпической музыки — от кельтского рока до викинг-пауэр-метала — и отправляйтесь в плавание, чтобы сразиться с соперниками. Включены режимы одиночной игры, разделенного экрана и онлайн-игры PVP.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1345820/62967f9707a77964895c844ec8492f48b7a05804/ss_62967f9707a77964895c844ec8492f48b7a05804.600x338.jpg?t=1784279372",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1345820/f61c8e324da329e62c6bb90ab5267a5aaa2dbd0e/ss_f61c8e324da329e62c6bb90ab5267a5aaa2dbd0e.600x338.jpg?t=1784279372",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1345820/4d3d9d2c8b7f1d1151546490eaa245041f3ecb76/ss_4d3d9d2c8b7f1d1151546490eaa245041f3ecb76.600x338.jpg?t=1784279372",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1345820/9fef671d95c7faa357351e65f2da707efa577813/ss_9fef671d95c7faa357351e65f2da707efa577813.600x338.jpg?t=1784279372"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6535713": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6530335": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6531583": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6521595": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6543530": {
+    "steam": {
+      "found": true,
+      "appid": 909570,
+      "name": "Spuds Unearthed",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/909570/header.jpg",
+      "shortDesc": "Spuds Unearthed is an experimental combination of an action game and a real-time strategy. The game is distinguished by a polished setting, humor and a unique idea for the gameplay.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/909570/ss_e97cf1b10b988892eb40447fee6e6308c1e7d6ca.600x338.jpg?t=1728556255",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/909570/ss_7be24aaa56f63494aa7a6cc960d91811144b88a5.600x338.jpg?t=1728556255",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/909570/ss_e0e322a35bb204a365b67dc3f128d9cb3087c567.600x338.jpg?t=1728556255",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/909570/ss_191fa198a88956c53b172aac55090761e8b3e0bb.600x338.jpg?t=1728556255"
+      ],
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Стратегии"
+      ]
+    }
+  },
+  "t-6494843": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6485833": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6495302": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6512930": {
+    "steam": {
+      "found": true,
+      "appid": 1981610,
+      "name": "Wanted: Dead",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1981610/header.jpg",
+      "shortDesc": "A hard, gory hack-and-slash shooter from ex–Ninja Gaiden and Dead or Alive devs. Play Lt. Hannah Stone of Hong Kong’s Zombie Unit: parry, dismember, and bullet-time through a corporate conspiracy, then cool down with a bowl of ramen. A PS2-era cult classic that knows exactly what it is.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1981610/ss_b8d76d34668685babe5261774c566997880860cc.600x338.jpg?t=1795107941",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1981610/ss_f43d0f37915690087ce9b732c62da917221299b1.600x338.jpg?t=1795107941",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1981610/ss_08de54d3f07fbf5acbf245143b40786e1b53828e.600x338.jpg?t=1795107941",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1981610/ss_0964c7e2d701b8c70965eda0617ac1bfec75c79d.600x338.jpg?t=1795107941"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Ролевые игры"
+      ]
+    }
+  },
+  "t-6489593": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6487672": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6487771": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6487761": {
+    "steam": {
+      "found": true,
+      "appid": 2417310,
+      "name": "ForeVR Cornhole VR",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417310/header.jpg",
+      "shortDesc": "Это определенно одна из лучших в мире игр для активного отдыха. ForeVR Cornhole — лучший (и самый первый!) симулятор корнхола для VR!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417310/ss_2de0356663f2d488e327cbb5b4b7b919bb617d04.600x338.jpg?t=1687972241",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417310/ss_8898b118637f22c45f845d629efb0e1174ba28e3.600x338.jpg?t=1687972241",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417310/ss_78a0a02e7fd7f7c0a9e6bd5d1dbc8e65c60b591c.600x338.jpg?t=1687972241",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2417310/ss_e1379bd5cf634292388dc5c8dede6de13e2ee1b7.600x338.jpg?t=1687972241"
+      ],
+      "genres": [
+        "Казуальные игры",
+        "Спорт",
+        "Стратегии"
+      ]
+    }
+  },
+  "t-6487300": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6487670": {
+    "steam": {
+      "found": true,
+      "appid": 2547030,
+      "name": "Catch Up",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2547030/header.jpg",
+      "shortDesc": "Добро пожаловать в волшебный мир \"Catch Up\"! Приготовьтесь отправиться в захватывающее приключение по платформенной точности, какое вы никогда не видели раньше! Присоединитесь к эпическому путешествию смелого кота, где вашими лучшими союзниками будут умение и точность.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2547030/ss_718338d9531768ef7f9424c1bf530268f95f24f8.600x338.jpg?t=1726776664",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2547030/ss_eeb4719dac0ca9b17ac4bad53d6195857fae6788.600x338.jpg?t=1726776664",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2547030/ss_b97e1c07c988864e1183e464fd450e4a98cb335c.600x338.jpg?t=1726776664",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2547030/ss_afab41b6fa7a620940f04e67045df39796dc287f.600x338.jpg?t=1726776664"
+      ],
+      "genres": [
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6485830": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6486742": {
+    "steam": {
+      "found": true,
+      "appid": 1232940,
+      "name": "The Under Presents",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1232940/header.jpg",
+      "shortDesc": "From the creators of “Virtual Virtual Reality” - Welcome to the Under! A time and mind bending, multiplayer, theatrical adventure featuring a cast of colorful live and pre-recorded characters, time wizardry, magic to perform and stories to uncover.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1232940/ss_0cbef8d48ff7cddce36f2b77a0e84d122093f1f0.600x338.jpg?t=1666993711",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1232940/ss_90a48a92c3f8875c2cb3ef02f28ed3b7db81678f.600x338.jpg?t=1666993711",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1232940/ss_3675f9ac28dc502c44b854328fc8ea7c68502ac2.600x338.jpg?t=1666993711",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1232940/ss_4dc98d2014116968622d8cab36fb4869c51f4c1f.600x338.jpg?t=1666993711"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6487299": {
+    "steam": {
+      "found": true,
+      "appid": 2791320,
+      "name": "Traffic Master",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2791320/header.jpg",
+      "shortDesc": "In the bustling city of Metroville, traffic congestion has reached unprecedented levels, causing frustration and delays for its residents. To address this issue, the city council introduces the traffic control initiative. you are responsible for managing traffic flow and resolving gridlock.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2791320/ss_4e4b7300dfa90f45654fbdd0b73bc52828f913a7.600x338.jpg?t=1707239274",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2791320/ss_d81db1802262f8366962fd70b55d0c84e8628bb6.600x338.jpg?t=1707239274",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2791320/ss_d91542b9b6936fd98c1195224ab3317e5bfeb394.600x338.jpg?t=1707239274",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2791320/ss_9a70f70e53fb1a5e2e4393cb6eb5b17c9c6c9c61.600x338.jpg?t=1707239274"
+      ],
+      "genres": [
+        "Казуальные игры",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6466999": {
+    "steam": {
+      "found": true,
+      "appid": 1903670,
+      "name": "Peaky Blinders: The King's Ransom Complete Edition",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903670/header.jpg",
+      "shortDesc": "Prove you have what it takes to join the Peaky Blinders in The King's Ransom, a narrative VR game inspired by the epic gangster drama. Complete with all DLC included – including 7 additional missions and challenges!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903670/ss_a075c5c0aa984e58ccbf501338ee4776ba11e520.600x338.jpg?t=1763131507",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903670/ss_3bc32df975c4f6f9b49c3d24a033e5559211b7cf.600x338.jpg?t=1763131507",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903670/ss_1374b9707cc0e1ff0922fff3bc6d2f5cc70325b5.600x338.jpg?t=1763131507",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1903670/ss_9cfb22b63e6b956648fb2bfb9a6685309ded910a.600x338.jpg?t=1763131507"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ]
+    }
+  },
+  "t-6451079": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6475871": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6485270": {
+    "steam": {
+      "found": true,
+      "appid": 1031460,
+      "name": "Sail Forth",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1031460/header.jpg",
+      "shortDesc": "Ведите флот построенных вами кораблей по волнам океана, некогда поглотившего ключ к загадочному прошлому планеты. Подружитесь с местными жителями и наберите из них моряков в команду, встаньте на борьбу против дерзких пиратов и проложите курс через безбрежный мир.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1031460/ss_f158f51238a8c2d49cb310a83c0d814adbbca491.600x338.jpg?t=1773948578",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1031460/ss_e56c835f9922484b0dfcf372fff0032d005fbf92.600x338.jpg?t=1773948578",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1031460/ss_7bf36559cb00aa985347199748fcb74f4295f6ed.600x338.jpg?t=1773948578",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1031460/ss_035c19a92274c2eec85bf66d9d833387dad7a2b9.600x338.jpg?t=1773948578"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6477623": {
+    "steam": {
+      "found": true,
+      "appid": 2284860,
+      "name": "VRosty",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2284860/header.jpg",
+      "shortDesc": "Вместе с Врости, маленьким снеговиком, отправляйтесь в теплый мир! Его жизнь в опасности. Этот прыжок и бег был специально адаптирован для VR.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2284860/ss_96e5142114244a04295b3f6d30aa5f4a35adece5.600x338.jpg?t=1737620518",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2284860/ss_6ced2935dd3b60e60b977af6ec521e353132b948.600x338.jpg?t=1737620518",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2284860/ss_06f553cf9122c50e97afa3316f960756c0c7d468.600x338.jpg?t=1737620518",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2284860/ss_413f66a3cc8cbd7e0fd70b477123e31718480bf7.600x338.jpg?t=1737620518"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6475869": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6443528": {
+    "steam": {
+      "found": true,
+      "appid": 3368100,
+      "name": "VERY BAD DREAMS",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3368100/header.jpg",
+      "shortDesc": "Very Bad Dreams - это интенсивный и требовательный опыт, который испытает ваши нервы на прочность. Забудьте все, что вы знали об играх ужасов, Very Bad Dreams переходит границы игрового опыта. Разработанная французской инди-студией, она представляет собой нечто большее, чем просто игру.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3368100/ss_398732a09a60fb0936c7cb14e127ae9306e3365d.600x338.jpg?t=1737550341",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3368100/ss_835c3c199146bfbdfc6667676202ca426480a4c3.600x338.jpg?t=1737550341",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3368100/ss_b17cf9625567ffaa46da774cd9b5de178ee4c1ed.600x338.jpg?t=1737550341",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3368100/ss_fb3c8995560553696dfefa40bf9a2e5b846ac5c2.600x338.jpg?t=1737550341"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6473460": {
+    "steam": {
+      "found": true,
+      "appid": 1782760,
+      "name": "FINAL FURY",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1782760/header.jpg",
+      "shortDesc": "FINAL FURY — это революционная VR-игра, которая сочетает классическую механику боевых игр с реальными поединками. Вы не просто нажимаете кнопки, ВЫ заставляете каждый удар иметь значение. Тренируйтесь в одиночку или сражайтесь с лучшими бойцами галактики онлайн!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1782760/1dfe7b80921aa8eb00ea15839a76d4ac56029c0b/ss_1dfe7b80921aa8eb00ea15839a76d4ac56029c0b.600x338.jpg?t=1772842639",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1782760/40494744edaff67df3b95e04937995cb6b040b55/ss_40494744edaff67df3b95e04937995cb6b040b55.600x338.jpg?t=1772842639",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1782760/db6bfbba4625b371841009197f708a446153237c/ss_db6bfbba4625b371841009197f708a446153237c.600x338.jpg?t=1772842639",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1782760/cb77ab44fef13dcd7aaffb3e4a835d5f11ef25f8/ss_cb77ab44fef13dcd7aaffb3e4a835d5f11ef25f8.600x338.jpg?t=1772842639"
+      ],
+      "genres": [
+        "Экшены",
+        "Ранний доступ"
+      ]
+    }
+  },
+  "t-6469225": {
+    "steam": {
+      "found": true,
+      "appid": 3134730,
+      "name": "Двери (The Doors)",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3134730/header.jpg",
+      "shortDesc": "Азартный и увлекательный кликер на запоминание и удачу. Подходит для всех возрастов. Кликай по дверям и собирай все кристаллы, пока не кончилось время. Кидай кости, они откроют выпавшее кол-во дверей. Запоминай, что за ними, а другие открывай на свой страх и риск.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3134730/ss_bb64b539424aa7acd207f9f8fbdb87a5ad2c2c9b.600x338.jpg?t=1729756278",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3134730/ss_c75f4dddc7a40da96ef5c1a1e04f8aead86bdb2d.600x338.jpg?t=1729756278",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3134730/ss_9f35c5e10339f30c7d92872859c1578d3064cc87.600x338.jpg?t=1729756278",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3134730/ss_c9ef40cec38a7047740fee22cc9c7112e90c4075.600x338.jpg?t=1729756278"
+      ],
+      "genres": [
+        "Казуальные игры",
+        "Бесплатные"
+      ]
+    }
+  },
+  "t-6468810": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6465761": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6452789": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6459834": {
+    "steam": {
+      "found": true,
+      "appid": 1270460,
+      "name": "TOSS!🍌",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1270460/header.jpg",
+      "shortDesc": "IT'S TIME TO GO BANANAS! Swing & toss yourself freely across spacey jungle-gym playgrounds as an acrobatic monkey, in this bananas VR platformer. Your agility, timing and VR gamer skill are about to go on a truly bananas ride!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1270460/ss_52687ae95fb5bef7332664b4580002dacb8bf85d.600x338.jpg?t=1782113485",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1270460/ss_cecbd806e178e7d896a0511a17bb4e3789c03525.600x338.jpg?t=1782113485",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1270460/ss_22f6869997b9fde493b10ca5a5d427f6a7d4a516.600x338.jpg?t=1782113485",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1270460/ss_970e90e03a8a1849e159a08f65da5c1745063e58.600x338.jpg?t=1782113485"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди",
+        "Спорт"
+      ]
+    }
+  },
+  "t-6452376": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6452375": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6451077": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6452009": {
+    "steam": {
+      "found": true,
+      "appid": 879140,
+      "name": "スペースチャンネル5 VR あらかた★ダンシングショー",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/879140/header.jpg",
+      "shortDesc": "Танцуйте, чтобы защитить Землю от вторжения пришельцев. Легендарная ритм-игра Space Channel 5 от SEGA для консоли Dreamcast выходит под названием Space Channel 5 VR Kinda Funky News Flash! для VR-систем.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/879140/ss_17057dba8a761cade311f9ebc9b65dea7985975e.600x338.jpg?t=1607498573",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/879140/ss_6a91d2aaa6c684a2bd94198a39f728c790453e42.600x338.jpg?t=1607498573",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/879140/ss_f2142f9cc7c961dfeb6033ab1a2051ad9ae92024.600x338.jpg?t=1607498573",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/879140/ss_286f65700721a695371f0ad2181bcc30435bdbd9.600x338.jpg?t=1607498573"
+      ],
+      "genres": [
+        "Экшены"
+      ]
+    }
+  },
+  "t-6451114": {
+    "steam": {
+      "found": true,
+      "appid": 1969000,
+      "name": "Yupitergrad 2: The Lost Station",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1969000/header.jpg",
+      "shortDesc": "In Yupitergrad 2, the players have extended mobility, a wider selection of tools, and a much richer game world with an open-ended structure. This is a VR adventure worth waiting for. The legend is back, bigger and better.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1969000/ss_6306224fd103e5f8befe6a136cbfe4f480531f9d.600x338.jpg?t=1699537400",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1969000/ss_19cb899c75be02bab6884e15ab6ebdf6d8b88b1c.600x338.jpg?t=1699537400",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1969000/ss_474049d48f05f3a2afb1431be59c4cca91ade70d.600x338.jpg?t=1699537400",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1969000/ss_2479c830dc822288e16ec11868d8cf342abd431c.600x338.jpg?t=1699537400"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6446458": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6444574": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6372406": {
+    "steam": {
+      "found": true,
+      "appid": 4106390,
+      "name": "Out Of The Shadows (2025)",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4106390/header.jpg",
+      "shortDesc": "A stealth adventure thriller where every shadow is your ally. Escape a maximum-security prison as a framed scientist in this story-driven third-person game of survival and revenge.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4106390/b68b523688331b49ca8f3debad46a32d3c57c075/ss_b68b523688331b49ca8f3debad46a32d3c57c075.600x338.jpg?t=1764366883",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4106390/23261f11bfd5944306f61d85702a178d35d06952/ss_23261f11bfd5944306f61d85702a178d35d06952.600x338.jpg?t=1764366883",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4106390/fcb47c72f0a24f255d5d2d49534cf94f5c2b05d3/ss_fcb47c72f0a24f255d5d2d49534cf94f5c2b05d3.600x338.jpg?t=1764366883",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4106390/417336f557a138047563f41833e65f23ce06b6ce/ss_417336f557a138047563f41833e65f23ce06b6ce.600x338.jpg?t=1764366883"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Инди",
+        "Бесплатные"
+      ]
+    }
+  },
+  "t-6354100": {
+    "steam": {
+      "found": true,
+      "appid": 1413020,
+      "name": "Superfly",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1413020/header.jpg",
+      "shortDesc": "Superfly is a virtual reality action game where you play as the superhero of your dreams. Mix and match twelve unique movement modes to fly through a massive open-world city full of challenges for your movement and combat skills.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1413020/ss_6a556241d47ad938bc8a09b1e039ac545729bb25.600x338.jpg?t=1723066200",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1413020/ss_35739373e847dc180953efc0a862067aed311e66.600x338.jpg?t=1723066200",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1413020/ss_88cbcf4681bd2e8f5b57781ab74d13223a6dd7df.600x338.jpg?t=1723066200",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1413020/ss_9db6f2cd0a51ed280813b38f9c09f08e7d097661.600x338.jpg?t=1723066200"
+      ],
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6354094": {
+    "steam": {
+      "found": true,
+      "appid": 673600,
+      "name": "Prison Boss VR",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673600/header.jpg",
+      "shortDesc": "Prison Boss VR превращает вашу виртуальную реальность в тюремную камеру! Создавайте сигареты, алкоголь и печенье для сокамерников! Наращивайте репутацию и улучшайте условия содержания! Заработайте столько денег, что они перестанут помещаться в камеру, и станьте тюремным воротилой!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673600/ss_eaf640b03e61fd1141e3bb9dd2ec4fbec24141f6.600x338.jpg?t=1780514071",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673600/ss_b8035957015368bb6336ba7b646644cace099369.600x338.jpg?t=1780514071",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673600/ss_def99efdc7ef7ef0eeb1922a43b8346a6db5a549.600x338.jpg?t=1780514071",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/673600/ss_f9a674bde4ad0f97d2bfa066ead888382730e6c5.600x338.jpg?t=1780514071"
+      ],
+      "genres": [
+        "Инди",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6352464": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6278588": {
+    "steam": {
+      "found": true,
+      "appid": 2023880,
+      "name": "The Tale of Onogoro",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2023880/header.jpg",
+      "shortDesc": "An action adventure game that can only be experienced in VR. Haru has summoned you to Onogoro Island in a parallel world.Together, You must solve sprawling puzzles and defeat giant beasts called \"Kami\" that are blocking your path. It is up to you to save the world!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2023880/ss_f9521c5d48ed7cc4d0010ceafcfb1c203dc8e1f3.600x338.jpg?t=1769241627",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2023880/ss_b57af0988277f1a83edf61523213c9f9e66d25ce.600x338.jpg?t=1769241627",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2023880/ss_fb297251b518fe6c2753c5f3d156b74b74f3caeb.600x338.jpg?t=1769241627",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2023880/ss_686c2cfabf4e310d90c6c965d88c669a66df45e3.600x338.jpg?t=1769241627"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6238449": {
+    "steam": {
+      "found": true,
+      "appid": 1701560,
+      "name": "RUINSMAGUS",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1701560/header.jpg",
+      "shortDesc": "Dive in and experience the magical world of Grand Amnis! Armed with the gauntlet, explore the mysterious Ruins beneath the city with your companion Iris, a novice researcher, as you uncover the dark secrets and prevent a terrifying future in this narrative action adventure.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1701560/ss_89b79d67737b948b222fd23c6a5d8e59a9069164.600x338.jpg?t=1780981412",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1701560/fc2e923f22a39da9c9ac1da1c83e2139c0feedea/ss_fc2e923f22a39da9c9ac1da1c83e2139c0feedea.600x338.jpg?t=1780981412",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1701560/ss_5cdd055876b3bd49fe960dbb51bdebecfe817f61.600x338.jpg?t=1780981412",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1701560/ss_50f5370d604f5c5ac9b03f9fe493b2b0ca115816.600x338.jpg?t=1780981412"
+      ],
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Ролевые игры"
+      ]
+    }
+  },
+  "t-6260759": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6249021": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6252048": {
+    "steam": {
+      "found": true,
+      "appid": 1829370,
+      "name": "Death Horizon: Reloaded",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1829370/header.jpg",
+      "shortDesc": "The Horizon scientific research laboratory is a deceptively quiet place. When you came round, there were hundreds of the living dead all around you. Use both hands and your head: never stop shooting, climb up pipes and ladders, grab hold of ropes, and throw everything you find at the zombies.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1829370/ss_4c1fe0f2ed509b8694fb1b2d8054a1366f73f740.600x338.jpg?t=1741967164",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1829370/ss_c16e1274b1d96b652ba280a24038546baff84df8.600x338.jpg?t=1741967164",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1829370/ss_0c962f7d7a52ab6ad98cd99c88f5582e11bc6976.600x338.jpg?t=1741967164",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1829370/ss_a26340439e20787c5c48d0d1db438aa03940c888.600x338.jpg?t=1741967164"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ]
+    }
+  },
+  "t-6206034": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6248246": {
+    "steam": {
+      "found": true,
+      "appid": 866770,
+      "name": "Spaceteam VR",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/866770/header.jpg",
+      "shortDesc": "A chaotic, cooperative party game! Shout technobabble at your friends until your spaceship inevitably explodes. Attempt to follow randomly generated, incorrectly assigned instructions. Work together… as a Spaceteam!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/866770/ss_f960f02275320dbf9c661e870828741487082c9f.600x338.jpg?t=1654609769",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/866770/ss_060cad4dd32bd8435ef6964220098c043df9bce1.600x338.jpg?t=1654609769",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/866770/ss_53faa57fba5ec3bafa921124754600e11719db46.600x338.jpg?t=1654609769",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/866770/ss_cf69413e32cd3c9eb104621bb0dc5e02a384b668.600x338.jpg?t=1654609769"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6248716": {
+    "steam": {
+      "found": true,
+      "appid": 1931240,
+      "name": "MOTHERGUNSHIP: FORGE",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931240/header.jpg",
+      "shortDesc": "Craft. Shoot. Die. Repeat. Forge absurdly powerful guns and fight through the belly of a metal alien monstrosity in this VR FPS roguelite follow up to MOTHERGUNSHIP. Wanna build a rocket-firing-shotgun or a toxic spike-ball-launcher? Unleash your inner mad scientist, then take on the MOTHERGUNSHIP.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931240/ss_4e22a6fe5e7cda02902487c16155e64c0222ed8f.600x338.jpg?t=1792076597",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931240/ss_1eba05e4dc48b5752ce4ec334faec5870194c5f0.600x338.jpg?t=1792076597",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931240/ss_c3ebe47dc75424cc53fc729e56d59b86f7ab4efc.600x338.jpg?t=1792076597",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1931240/ss_25c6f47d8730d9b6bd22512eaeebef905e28a947.600x338.jpg?t=1792076597"
+      ],
+      "genres": [
+        "Экшены",
+        "Инди"
+      ]
+    }
+  },
+  "t-6167995": {
+    "steam": {
+      "found": false
+    }
+  },
+  "t-6169094": {
+    "steam": {
+      "found": true,
+      "appid": 1121140,
+      "name": "Ionia",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1121140/header.jpg",
+      "shortDesc": "IONIA is an hour-long single-player interactive story for all ages. Get up close with music-inspired creatures in a lush forest teeming with life. Every purchase benefits real-world wildlife, with 5% of proceeds going directly to the Steve Irwin Foundation, Wildlife Warriors Worldwide.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1121140/ss_7df09ed96866005afdf92bdf2a9ff9a446b4adc0.600x338.jpg?t=1674247954",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1121140/ss_fbd4ff302fcc0ec2d027ee00546d5916c51fbae6.600x338.jpg?t=1674247954",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1121140/ss_8db7cd95ef07b542d8a4462bf0c1538e2dd99f41.600x338.jpg?t=1674247954",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1121140/ss_763567606a1e2b0cce8b909ea71696d810174326.600x338.jpg?t=1674247954"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6169104": {
+    "steam": {
+      "found": true,
+      "appid": 1118070,
+      "name": "1976 - Back to midway",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118070/header.jpg",
+      "shortDesc": "Ты готов путешествовать во времени и отправиться в 1943 год, где ты снова сможешь насладиться ощущениями классических аркадных игр о воздушных боях? Благодаря виртуальной реальности, ты откроешь для себя новый уровень погружения и зрелищности, без ущерба для подлинной сущности игры и веселья.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118070/ss_ca7461798c38dfc8c547dcca33802d754ced6e0d.600x338.jpg?t=1626404184",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118070/ss_50dc5368fa90b25a59f1c3125f4254f858416b76.600x338.jpg?t=1626404184",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118070/ss_d413ff0953599c353fb1aafd44fdfaebae6322e3.600x338.jpg?t=1626404184",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1118070/ss_75714bca45238e30912a136938f2e7ff172767f8.600x338.jpg?t=1626404184"
+      ],
+      "genres": [
+        "Экшены",
+        "Инди",
+        "Симуляторы"
+      ]
+    }
+  },
+  "t-6146804": {
+    "steam": {
+      "found": true,
+      "appid": 1497000,
+      "name": "OceanCraft",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497000/header.jpg",
+      "shortDesc": "OceanCraft is a game about surviving alone - or with your friends on a self build vehicle in the ocean.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497000/ss_170280eb31a31985797083f2f3bcfd686bbaad70.600x338.jpg?t=1667376992",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497000/ss_056014e95195cd7936503377d3205e484e453293.600x338.jpg?t=1667376992",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497000/ss_54f5659f871d27f8de8ab70a4e0abe3e71afe272.600x338.jpg?t=1667376992",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1497000/ss_e5b886ccc3adea59edd044b2f70f654747cc108b.600x338.jpg?t=1667376992"
+      ],
+      "genres": [
+        "Приключенческие игры",
+        "Ранний доступ"
+      ]
+    }
+  },
+  "t-6156828": {
+    "steam": {
+      "found": true,
+      "appid": 1914750,
+      "name": "Resist",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1914750/header.jpg",
+      "shortDesc": "A dystopian future. An authoritarian regime. A tale of violence, intrigue, and hope. Swing from towering skyscrapers and battle deadly enemies as you fight to free your city from the evil that consumes it. With a kinetic swinging system, intense gunplay, and an immersive story campaign.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1914750/ss_06b16ca40b723a5bfa0b6e7b2a5f66780af51dfc.600x338.jpg?t=1755224346",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1914750/ss_fe15e0ec0d43e74df780deb3a6ad798f362747fd.600x338.jpg?t=1755224346",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1914750/ss_0028b11d67a5bbc6909cf79410d2a5c962d36d8d.600x338.jpg?t=1755224346",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1914750/ss_ca05a9e8d2f167c393c683b41b8d1cdd4bf377be.600x338.jpg?t=1755224346"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры"
+      ]
+    }
+  },
+  "t-6153216": {
+    "steam": {
+      "found": true,
+      "appid": 1752810,
+      "name": "PAPER BIRDS",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752810/header.jpg",
+      "shortDesc": "Paper Birds is a 30 minute interactive story about a young musician in search of true inspiration. Starring Ed Norton, Joss Stone, and Archie Yates, this VR film offers unique moments of interactivity, inviting you to conduct music, unlock portals, light up the invisible world, and more.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752810/ss_d590306c062e8463614f9ee9881a7c9fb74e4481.600x338.jpg?t=1645386756",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752810/ss_59828b9763609f6fa61e999ed52b11c9e3b4b56d.600x338.jpg?t=1645386756",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752810/ss_710dd4f48fdf1d6366128283cf0a74998cf05b51.600x338.jpg?t=1645386756",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1752810/ss_6e1dc1262cdc911ea35b71d17b421ea56e24c626.600x338.jpg?t=1645386756"
+      ],
+      "genres": [
+        "Казуальные игры",
+        "Инди",
+        "Разработка игр"
+      ]
+    }
+  },
+  "t-6152615": {
+    "steam": {
+      "found": true,
+      "appid": 1139310,
+      "name": "Ven VR Adventure",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1139310/header.jpg",
+      "shortDesc": "Ven VR Adventure – это VR-платформер для одного игрока. Вы окажетесь вместе с Веном на неизвестной планете, чей магический мир хочет уничтожить пришелец по имени Брюс Нельсон.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1139310/ss_a2d2b93dcccf9cc8c6f4512e87b3669668acaeed.600x338.jpg?t=1698246993",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1139310/ss_35362c8f312eb85ed247d481c04aa7e93070bfa2.600x338.jpg?t=1698246993",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1139310/ss_4ce4c60c4247c71086c81ce88688cb4d91b7dc6e.600x338.jpg?t=1698246993",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/1139310/ss_37ac03bea0db9e73c04b6059a5a31dcdb0edf7ed.600x338.jpg?t=1698246993"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Казуальные игры",
+        "Инди"
+      ]
+    }
+  },
+  "t-6151332": {
+    "steam": {
+      "found": true,
+      "appid": 941959,
+      "name": "Devil May Cry 5 - Sweet Surrender",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/941959/header.jpg",
+      "shortDesc": "Бич дьявола, созданный Нико для успокоения Кирие. Неро не может массажировать Кирие, не навредив ей, поэтому это устройство изготовлено из мягких материалов. Подходит для снятия боли в плечах и бедрах.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/941959/ss_cb0761584dd9bd33eeac4e84e6315cedcbed5851.600x338.jpg?t=1702627751"
+      ],
+      "genres": [
+        "Экшены"
+      ]
+    }
+  },
+  "t-6148844": {
+    "steam": {
+      "found": true,
+      "appid": 942390,
+      "name": "Captain ToonHead vs the Punks from Outer Space",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/942390/header.jpg",
+      "shortDesc": "Ever wanted to beat a T-Rex up with a chancla, while building powerful towers that shoot piñatas, hot sauce and heat-seeking fireworks? Captain ToonHead is the VR tower defense game of your cartooniest dreams.",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/942390/ss_ab2670a7f4e7bed86581e2d92dc8a9ca18ab4a8b.600x338.jpg?t=1684425980",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/942390/ss_0b95f9f2ddb5b15f331f9e790603b257c13cd079.600x338.jpg?t=1684425980",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/942390/ss_e8003819b59156ed9a9cf5fbadd321b8cfdfb8a0.600x338.jpg?t=1684425980",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/942390/ss_aa80e5b338b2feb07fe5845eb94b112dcf80716c.600x338.jpg?t=1684425980"
+      ],
+      "genres": [
+        "Экшены",
+        "Приключенческие игры",
+        "Инди",
+        "Стратегии"
+      ]
+    }
+  },
+  "t-6066085": {
+    "steam": {
+      "found": true,
+      "appid": 2510960,
+      "name": "Temtem: Swarm",
+      "coverUrl": "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2510960/header.jpg",
+      "shortDesc": "Ловите темтемов и развивайте их способности, ищите выигрышные стратегии и сражайтесь с огромными боссами в этом динамичном шутере с элементами выживания. Играйте в одиночку или объединитесь с двумя другими людьми благодаря системе поиска напарников!",
+      "screenshots": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2510960/e0ed64b799a72617b79fb0191078a73ca4acb651/ss_e0ed64b799a72617b79fb0191078a73ca4acb651.600x338.jpg?t=1793694699",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2510960/ff036f7e2378df6520e53fda236f6683bd0639fa/ss_ff036f7e2378df6520e53fda236f6683bd0639fa.600x338.jpg?t=1793694699",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2510960/5077e871c661b317ccf6e620e093959177c5596f/ss_5077e871c661b317ccf6e620e093959177c5596f.600x338.jpg?t=1793694699",
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2510960/c4f6f1d3a47f3d0f5d942dc6ec1b8b824be6ff25/ss_c4f6f1d3a47f3d0f5d942dc6ec1b8b824be6ff25.600x338.jpg?t=1793694699"
+      ],
+      "genres": [
+        "Экшены",
+        "Казуальные игры",
+        "Ролевые игры"
       ]
     }
   }
