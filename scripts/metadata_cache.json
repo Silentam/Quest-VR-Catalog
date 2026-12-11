@@ -21474,5 +21474,16 @@
         "Ролевые игры"
       ]
     }
+  },
+  "t-6950402": {
+    "steam": {
+      "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Resident Evil Code Veronica X VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/4799976/icone_512.png",
+      "summary": "Resident evil code veronica x standalone testado em quest2 e quest 3"
+    }
   }
 }
