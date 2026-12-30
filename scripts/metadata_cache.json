@@ -6207,6 +6207,12 @@
   "t-6593590": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Air Hockey | Ultimate Air Hockey VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/465184/gyu.png",
+      "summary": "Ultimate Air Hockey VR delivers arcade excitement with intuitive controls and realistic physics. Play intense matches solo or with friends. Smooth gameplay makes it straightforward fun."
     }
   },
   "t-6439170": {
@@ -6764,6 +6770,12 @@
   "t-6569291": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Rescue The Holes",
+      "coverUrl": "https://cdn.sidequestvr.com/file/1301472/2560x1440-10.png",
+      "summary": "Rescue The Holes is a Mixed Reality Escape Puzzle Game where you have to help cute loopy characters called Holes navigate through a series of obstacles and traps without touching anything! This solo indie developed game challenges your psychomotor, focus and problem solving skills!"
     }
   },
   "t-6465511": {
@@ -6795,6 +6807,9 @@
   },
   "t-6580451": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -6893,6 +6908,9 @@
   },
   "t-6617291": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -7167,6 +7185,12 @@
   "t-6639057": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Loco Dojo Unleashed",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859687/75363518_647429797038105_1945366066639145885_n.webp",
+      "summary": "Enter the whimsical wooden world of Loco Dojo & step up to Grand Sensei’s ‘Table of Trials’ to pit your silliest skills against (up to) 3 friends or strangers in this hilariously competitive multiplayer party game"
     }
   },
   "t-6650484": {
@@ -7240,6 +7264,12 @@
   "t-6464116": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Laid-Back Camp - Virtual - Fumoto Campsite",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858067/75195910_447282663186953_4641680459216133793_n.webp",
+      "summary": "Experience Laid-Back Camp in 3D!\n\nTogether, Rin (you!) and Nadeshiko embark on a new camping adventure at the Fumoto Campsite, taking pictures and trying lots of delicious food.\n\nAbout the Game\nNadeshiko, Rin & co. encounter a variety of unique situations. Join them in VR for a short adventure game (each version is about the length of an anime episode), where the fully voiced characters and vibrant scenery will make you feel like you’re really there!\n\nCast\nNadeshiko Kagamihara (Yumiri Hanamori)\nRin..."
     }
   },
   "t-6614205": {
@@ -8549,6 +8579,9 @@
   "t-6614229": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6597106": {
@@ -9303,6 +9336,12 @@
   "t-6577491": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Realm Protector",
+      "coverUrl": "https://cdn.sidequestvr.com/file/506816/854x480_thumbnail_v2.png",
+      "summary": "Realm Protector is an Action - Tower Defence game with unique approach to the genre."
     }
   },
   "t-6477879": {
@@ -9371,6 +9410,9 @@
   },
   "t-6617254": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -9521,6 +9563,12 @@
   "t-6247824": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "My Town Zombie",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857409/75534974_460376119210545_4022465671407049621_n.webp",
+      "summary": "have to survive from zombies running from all directions."
     }
   },
   "t-6530330": {
@@ -9675,6 +9723,12 @@
   "t-6608846": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Music Pavilion",
+      "coverUrl": "https://cdn.sidequestvr.com/file/372678/screenshot-9.png",
+      "summary": "An immersive VR experience that enables you to explore and create music with various instruments, all synchronized to a global clock and customizable to your chosen musical scale."
     }
   },
   "t-6610940": {
@@ -10176,6 +10230,12 @@
   "t-6533871": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "GunSpinning VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857932/38974824_736163904213462_3505538876990978938_n.webp",
+      "summary": "GunSpinning VR is a rail shooter that takes place in a small city in the wild west. The city is invested by zombies and aliens and you have to clean it up to find the source of the infection."
     }
   },
   "t-6568398": {
@@ -10893,6 +10953,12 @@
   "t-6509855": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Quack The Pipes!",
+      "coverUrl": "https://cdn.sidequestvr.com/file/288582/pipes_854x480-1.png",
+      "summary": "Use your plumber powers to place pipes, join the vases and make the water flow! Help little ducks to have fun surfing a water jet! You don't want to sadden a duck... Beware, make it in time, or the water will overflow..."
     }
   },
   "t-6650467": {
@@ -11028,6 +11094,12 @@
   "t-6451081": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Labyrinth Trap",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858750/75557066_1359571244554831_2985473566470039466_n.webp",
+      "summary": "Labyrinth Trap is the classic Labyrinth Maze game, where you move ball to the goal, avoiding all the obstructions and holes. It is very cool addictive game for kids, adults and every one. This Labyrinth Maze game has amazing graphics with wooden texture."
     }
   },
   "t-6532670": {
@@ -11096,6 +11168,12 @@
   "t-6640234": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Hand Simulator Mini Games",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2746926/screenshot-2025-12-01-at-220856.png",
+      "summary": "Relaxing Fun with Your Bare Hands in Your Room! Perfect for anyone seeking lighthearted, relaxing, and innovative gameplay."
     }
   },
   "t-6519722": {
@@ -11986,6 +12064,12 @@
   "t-6563381": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "MR PRIVATE DANCERS SANDBOX",
+      "coverUrl": "https://cdn.sidequestvr.com/file/555920/mr-private-dancers-sandbox-cover.png",
+      "summary": "MIXED REALITY AND HAND TRACKING APP WITH CUSTOMIZABLE DANCERS DANCING ON DIFFERENT MUSIC STYLES"
     }
   },
   "t-6574832": {
@@ -12626,6 +12710,12 @@
   "t-6695159": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Descent Alps",
+      "coverUrl": "https://cdn.sidequestvr.com/file/147323/cover2.png",
+      "summary": "Adrenaline and flow in the slopes."
     }
   },
   "t-6451635": {
@@ -12670,16 +12760,34 @@
   "t-6695126": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Cartridge '81",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2860093/39035466_2716992978605388_4711478746166188144_n.webp",
+      "summary": "Do you remember when video games were all about blasting meaningless, colorful pixels? Now you can truly relive that joyful era in VR."
     }
   },
   "t-6695131": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Cosmic Storm Attack",
+      "coverUrl": "https://cdn.sidequestvr.com/file/131857/3_cover_landscape-2560-1440png.png",
+      "summary": "There's an asteroid storm coming for the space station, defend it as best you can."
     }
   },
   "t-6695143": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Crop Craze",
+      "coverUrl": "https://cdn.sidequestvr.com/file/395179/coverimagesafeareatemplatelandscape-trademark.png",
+      "summary": "Crop Craze is the first fully immersive Virtual Reality farm simulator. Plant crops, feed animals, complete upgrades, and more in this brand-new game!​"
     }
   },
   "t-6497417": {
@@ -12771,6 +12879,12 @@
   "t-6642443": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Bridge the Gap!",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857979/38974907_1334000654398846_3304280367852094812_n.webp",
+      "summary": "Little Monkies need your help! Become the friendly spirit entity and lead their colorful pack through the mysterious Bricklands. Create safe passages between the portals, ensure Monkies safety and help them overcome all environmental obstacles!"
     }
   },
   "t-6617243": {
@@ -12844,6 +12958,9 @@
   "t-6650650": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6620521": {
@@ -12867,6 +12984,12 @@
   "t-6667650": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Balloon Bats",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857791/499295969_1425386579099471_5197157664857202229_n.webp",
+      "summary": "Soar the Skies in Balloon Bats!\n\nMaster the art of flight with revolutionary wing-flapping mechanics in this exhilarating multiplayer VR experience! Take to the skies as a bat, feel the rush of wind beneath your wings, and pop balloons in frantic aerial competitions.\n\nWhy Players Love Balloon Bats:\nRevolutionary Flight System:** Experience true freedom with the most advanced flying mechanics in VR. Flap your arms to soar, dive with precision, glide effortlessly, and climb with agility. \nAerial Minigame..."
     }
   },
   "t-6608813": {
@@ -13261,6 +13384,12 @@
   "t-6455591": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Boule Petanque",
+      "coverUrl": "https://cdn.sidequestvr.com/file/120323/icon_boulepetanquepng.png",
+      "summary": "BOULE PETANQUE is a VR sports game that makes you play boules or pétanque or boccia."
     }
   },
   "t-6697355": {
@@ -13291,6 +13420,12 @@
   "t-6547193": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Tennis On-Court",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859472/38982510_861705818803945_7283715561016832670_n.webp",
+      "summary": "Tennis On-Court is the ultimate tennis simulator to discover!"
     }
   },
   "t-6063068": {
@@ -13381,6 +13516,9 @@
   },
   "t-6445052": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -13704,6 +13842,12 @@
   "t-6617245": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Tangle Breaker",
+      "coverUrl": "https://cdn.sidequestvr.com/file/736347/sq1.png",
+      "summary": "Tangle Breaker is a fun and engaging puzzle game that challenges you to untangle colorful ropes! Each level gets more difficult as the knots grow more complex, testing your problem-solving skills and strategic thinking. With its vibrant 3D graphics and intuitive controls, it's suitable for all ages. Twist, pull, and unravel the ropes to solve the puzzles. Are you ready to become the ultimate Tangle Breaker? Jump in and enjoy hours of addictive fun!"
     }
   },
   "t-6553202": {
@@ -13793,6 +13937,12 @@
   "t-6553775": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Void Racer: Extreme",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858654/39031399_610844499596438_3224541877029785117_n.webp",
+      "summary": "\"If you are looking for a fast-paced racing game and love sci-fi vibes, this is the game for you.\" - The Verge"
     }
   },
   "t-6433689": {
@@ -14022,11 +14172,23 @@
   "t-6552666": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Metal Frog Solid : Road to Revenge",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859960/38982699_657340962210286_4215863837518478562_n.webp",
+      "summary": "It's about time a certain frog has their revenge!\n\nBuckle up for a large dose of first person mayhem as you become Metal Frog Solid. Rack up damage, complete revenge tasks, unlock new levels, and fulfill your destiny to become a God of the Metalverse. Get that adrenaline coursing through those webbed hands with different metal music in each level. Go the extra mile with endless mode and see just how much you can handle as it ramps up. Work your way up the leaderboards and compare with friends.\n\nWhip..."
     }
   },
   "t-6600831": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Restaurant Tycoon Dreams",
+      "coverUrl": "https://cdn.sidequestvr.com/file/736342/sq1.png",
+      "summary": "\"Restaurant Tycoon Dream\" is a VR arcade idle game that lets you build and manage your culinary empire! Design your dream restaurant, craft delicious dishes, and serve eager customers. Upgrade your kitchen, train staff, and expand to new locations. Experience the rush of restaurant management in immersive VR. Ready to become a culinary tycoon?"
     }
   },
   "t-6553203": {
@@ -14353,6 +14515,9 @@
   "t-6637878": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6637461": {
@@ -14453,6 +14618,9 @@
   },
   "t-6549781": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -14728,11 +14896,20 @@
   "t-6655691": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6655055": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Rage Room VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/260805/38974647_2351176698356466_2236092896766914850_n.jpg",
+      "summary": "Try to break as many objects as possible in 60 seconds. Compete with your friends!"
     }
   },
   "t-6477887": {
@@ -14758,6 +14935,9 @@
   },
   "t-6617295": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -14796,6 +14976,12 @@
   "t-6654494": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Hunting game ONLINE: Hunter VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2042587/video-cover-2560x1440-hunting-online.png",
+      "summary": "Hunting ONLINE is a VR hunting game set in a funny low-poly world where players can hunt wild animals across huge map with other players."
     }
   },
   "t-6654541": {
@@ -14876,11 +15062,20 @@
   "t-6637464": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6637509": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Squat Game VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858614/473393901_3909185772694877_9181024077426263518_n.webp",
+      "summary": "Squat Game VR is an intense and immersive virtual reality experience where teams face off in a deadly competition. Players must work together to navigate a series of thrilling challenges that test their strategy, speed, and endurance. Only the last team standing will emerge victorious in this high-stakes, adrenaline-pumping game."
     }
   },
   "t-6637617": {
@@ -14891,6 +15086,12 @@
   "t-6572499": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Car Parking Simulator - Racing & Driving",
+      "coverUrl": "https://cdn.sidequestvr.com/file/27601/Sidequest image.png",
+      "summary": "Car Parking Simulator is a fully interactive, realistic and immersive car parking experience, propelling varied levels of escalating challenges, testing your abilities of car handling and parking to its fullest."
     }
   },
   "t-6619302": {
@@ -14982,6 +15183,12 @@
   "t-6624855": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "AR Basketball FreeThrow",
+      "coverUrl": "https://cdn.sidequestvr.com/file/296449/1440-x-1440.jpg",
+      "summary": "This is an Augmented Reality game where you can play Basketball Free Throw in your room!"
     }
   },
   "t-6533107": {
@@ -15026,15 +15233,24 @@
   "t-6607705": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6582125": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6498437": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -15154,6 +15370,12 @@
   "t-6554746": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Aim XR - Multiplayer Alpha Build",
+      "coverUrl": "https://cdn.sidequestvr.com/file/300523/screenshot_9-19-2020_1-02-38_pm.png",
+      "summary": "Run-and-gun shooter, 8v8 multiplayer. Shooting range with leaderboard"
     }
   },
   "t-6553544": {
@@ -15371,6 +15593,12 @@
   "t-6471703": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "VR Sparring Partner",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2860143/38982656_627708865904791_8554342771991975848_n.webp",
+      "summary": "\"VR Sparring Partner\" is a boxing app for enhancing counterattacks through parries and blocks."
     }
   },
   "t-6496920": {
@@ -15482,6 +15710,12 @@
   "t-6444043": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Under the Jolly Roger",
+      "coverUrl": "https://cdn.sidequestvr.com/file/280590/640x480_logo.jpg",
+      "summary": "Under the Jolly Roger tells you a story of Golden Age of Piracy. You can trade, fight, explore on your own!"
     }
   },
   "t-6442680": {
@@ -15774,6 +16008,12 @@
   "t-6623850": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "PianoVision",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857999/38974882_1106149664296779_8969548062417881250_n.webp",
+      "summary": "IMPORTANT: \nPianoVision is available with a one-time purchase for PianoVision Basic—which gives you access to over 1,000 public domain songs and the ability to import. An optional PianoVision Plus subscription unlocks an expansive library of 10,000+ popular songs and advanced mixed reality features. \nSome users from V1 prefer it over V2. If this is you, email zac@pianovision.app. If you try V2 and want to also try V1, we're happy to let you as well. We want everyone to have the best PV..."
     }
   },
   "t-6447733": {
@@ -16033,6 +16273,9 @@
   "t-6639044": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6244806": {
@@ -16084,6 +16327,12 @@
   "t-6619292": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Zombie Malibu Sunshine - Drive Shooter",
+      "coverUrl": "https://cdn.sidequestvr.com/file/1589166/landscapezombie2.png",
+      "summary": "Zombie Malibu"
     }
   },
   "t-6638437": {
@@ -16246,6 +16495,12 @@
   "t-6484412": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Kitchen Assembly",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858354/38974472_558782032689406_7511100900032257688_n.webp",
+      "summary": "* THIS IS A DEMO. FULL ACCESS €14.99 *\n\nThis hands-on VR lesson lets the student assemble and install a real kitchen from start to finish. The process consists of 50 steps, divided into multiple stages. The student is able to make use of necessary tools for each step, to consult the instructions tablet, and to ask for hints when not sure what to do next. For repeat processes, the student is aided by an invisible assistant. \n\nStudent will learn about: necessary tools, materials and steps required to..."
     }
   },
   "t-6607675": {
@@ -16476,6 +16731,9 @@
   "t-6602253": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6577510": {
@@ -16540,6 +16798,9 @@
   },
   "t-6681411": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -16633,6 +16894,9 @@
   "t-6674215": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6687026": {
@@ -16699,6 +16963,9 @@
   "t-6443786": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6506406": {
@@ -16754,6 +17021,12 @@
   "t-6641813": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Speck & Tether",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858785/38982554_949709017088012_7247118340102409547_n.webp",
+      "summary": "Immerse yourself in a serene and mesmerizing world where simplicity meets strategy, and every connection you make sparks satisfaction."
     }
   },
   "t-6670932": {
@@ -16799,10 +17072,19 @@
   "t-6660858": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "SlapFIGHT CHAMPIONSHIP VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859851/75307246_3452779328279371_7345354684950180301_n.webp",
+      "summary": "SlapFIGHT CHAMPIONSHIP VR is an exhilarating virtual reality (VR) game that puts your reflexes to the test. Step into an immersive virtual world where your hand-to-hand combat skills are pushed to the limit. Your objective? Slap your opponents with lightning-fast speed and precision."
     }
   },
   "t-6637468": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -16833,6 +17115,9 @@
   "t-6655052": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6651808": {
@@ -16858,6 +17143,12 @@
   "t-6554138": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Hunting Simulator Game: Sniper Hunter VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859784/38974713_1202129361064331_60133888375177517_n.webp",
+      "summary": "Find, aim, shoot - be a hunter, join hunting clash!"
     }
   },
   "t-6605534": {
@@ -16900,6 +17191,12 @@
   "t-6642441": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "V.E.C.S.",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859840/39001661_300140569473527_1606149395502867848_n.webp",
+      "summary": "Lobaki's new Virtual Electrical Circuits Simulator (VECS) is an immersive hands-on tool for students to learn about electronics like never before. With over a dozen embedded lessons, students are guided through the foundations of electricity and mechatronics by building and analyzing their own circuits. VECS accurately simulates real-world components like lightbulbs, batteries, resistors, capacitors, switches, motors, and more. The simulation even includes a multimeter, allowing students to measure the..."
     }
   },
   "t-6623009": {
@@ -16950,11 +17247,20 @@
   "t-6637605": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6637600": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Survivors of Xcalibur",
+      "coverUrl": "https://cdn.sidequestvr.com/file/1470856/2024-sox-meta-cover-landscape-2.png",
+      "summary": "Survivors of Xcalibur introduces a bold, new perspective to the bullet-heaven and survivor-like genres by harnessing the power of Virtual Reality. Inspired by genre-defining games like Vampire Survivors and Deep Rock Galactic: Survivor, this game delivers an unmatched sense of presence and agency. In VR, every battle becomes a visceral, physical challenge, allowing players to guide their knight like a fully poseable action figure, delivering deadly moves with precision and style."
     }
   },
   "t-6637601": {
@@ -16976,6 +17282,12 @@
   "t-6622994": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Sam and Marcus Hamburg Harbor Fish Market Adventure",
+      "coverUrl": "https://cdn.sidequestvr.com/file/581152/img_021766.jpg",
+      "summary": "Dive into 'Sam & Marcus: A Hamburg Fish Market Adventure'. This 360° VR experience takes you and your friend Marcus on a shared exploration of the Hamburg Fish Market. From the dynamism of the criers to the hidden gems among the stalls, experience the allure of one of the most vibrant markets together. Ready for an unforgettable journey?"
     }
   },
   "t-6448006": {
@@ -17020,10 +17332,19 @@
   "t-6617225": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Sun God Immortals",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858838/39003230_3025344087765393_993258896745815339_n.webp",
+      "summary": "The game mixes the strategy of tower defence with a real time first person VR shooter. Decide where to place the towers you have available to you and go forth and battle."
     }
   },
   "t-6617288": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -17049,6 +17370,12 @@
   "t-6617227": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Wallball",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858366/39001732_863435771679804_2022605637840861625_n.webp",
+      "summary": "Wallball is a new, fast-paced VR racket sports game where your goal is to hit the ball with your racket past your opponent into the goal while preventing them from hitting the ball past you for a goal."
     }
   },
   "t-6451636": {
@@ -17123,6 +17450,12 @@
   "t-6609766": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Solve the Wall",
+      "coverUrl": "https://cdn.sidequestvr.com/file/263868/stw-thumb-with-rays.jpg",
+      "summary": "Climbable puzzles in VR. Use magnets, handholds, hooks, and elevators to solve your way to the top."
     }
   },
   "t-6606725": {
@@ -17182,6 +17515,12 @@
   "t-6567239": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "THE B-TEAM",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859116/65398055_821152608348753_3572073645238910976_n.webp",
+      "summary": "The alien invasion is underway! The best and the brightest met the enemy head on, and got their butts kicked for the trouble. Now it is up to you and the members of the B-Team! Dodge to the left. Dodge to the right. Dodge to the left. No, that’s your right. Speed down the path while dodging obstacles and overcoming deadly enemy traps! These aliens are carrying heavy firepower. Use the Team’s special weapons to fight through wave after wave of determined enemies. We are facing an enemy that is truly..."
     }
   },
   "t-6570891": {
@@ -17233,6 +17572,9 @@
   },
   "t-6545912": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -17352,11 +17694,23 @@
   "t-6484399": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Neodori Infinity",
+      "coverUrl": "https://cdn.sidequestvr.com/file/364073/38982552_160123583580982_4335481840361239608_n.jpg",
+      "summary": "Boost and drift your way in this fast driving adventure inspired by retro classics!"
     }
   },
   "t-6481042": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Towerport",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859626/75644993_495799419049206_565227024668281892_n.webp",
+      "summary": "A VR tower defense experience where you function as both general and soldier. As the newly appointed Sky Marshall you oversee the defense effort and take on the enemy with bow, zeppelin, and battle orbs!"
     }
   },
   "t-6480604": {
@@ -17384,6 +17738,12 @@
   "t-6459825": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "HuntyVerse",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2637911/hv_v430_banner_2560x1440.png",
+      "summary": "Experience the ultimate hunting adventure in VR with HuntyVerse! Now FREE on Meta Quest!"
     }
   },
   "t-6462259": {
@@ -17790,6 +18150,12 @@
   "t-6478697": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Everything Beautiful",
+      "coverUrl": "https://cdn.sidequestvr.com/file/276715/2560x1440-16_9-1.png",
+      "summary": "Use your hands to play with a host of objects in an extremely satisfying experience."
     }
   },
   "t-6598798": {
@@ -17833,6 +18199,12 @@
   "t-6468409": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Fetal Heart VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857636/38974705_1381061072293219_6594606298155163231_n.webp",
+      "summary": "Fetal Heart VR is a self-teaching tool to learn geometry, anatomy, and function of Congenital Heart Diseases."
     }
   },
   "t-6698001": {
@@ -17893,6 +18265,9 @@
   },
   "t-6461341": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -17975,6 +18350,9 @@
   "t-6444046": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6605532": {
@@ -17985,11 +18363,20 @@
   "t-6697367": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6530445": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Diet Smash",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857310/38974905_1130532231082943_7507798861407713961_n.webp",
+      "summary": "Diet Smash has a 'Hit' mode in which you have to avoid bombs by hitting a shuttlecock flying in the background of the indoor badminton court of the 'My Town' worldview. And you can enjoy the 'Bounce' mode where you have to bounce the shuttlecock with a racket for a long time without dropping it on the ground in a confined..."
     }
   },
   "t-6501928": {
@@ -18015,6 +18402,12 @@
   "t-6670934": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Dead Zone: The Survivor",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2541693/zombie-survivor-store-image-v2.png",
+      "summary": "zombie"
     }
   },
   "t-6662025": {
@@ -18161,6 +18554,12 @@
   "t-6695134": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Counter Fight ICHIRAN",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857808/39031366_253752116383516_4351480156005761408_n.webp",
+      "summary": "Make some mouth-watering ramen!\n\n\"Counter Fight ICHIRAN\" is an all-new cooking game created with input from popular ramen store, ICHIRAN.\n\nICHIRAN is a famous tonkotsu ramen chain with 85 outlets in Japan. Established over 60 years ago, it's been perfecting its hit specialty tonkotsu ramen for a long time, which is why ICHIRAN's ramen is the best in the land. In fact, it's often touted in the media as a \"must-try cuisine\" for foreign visitors.\n\nGame Features:\n・Fulfill orders to get a high score!..."
     }
   },
   "t-6548224": {
@@ -18171,11 +18570,20 @@
   "t-6585645": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6443535": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Bounce Shot",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857430/39001665_1314092546165043_3428303366021699089_n.webp",
+      "summary": "Bounce Shot is the family-friendly version of the popular college game!"
     }
   },
   "t-6525038": {
@@ -18201,21 +18609,45 @@
   "t-6541534": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Bogo",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858210/38974480_302521980648453_5948253925109923840_n.webp",
+      "summary": "Come play with Bogo, your very own virtual pet! Bogo is a short Oculus Quest experience that features a scaling play..."
     }
   },
   "t-6637475": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Burn Circles",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859659/38974713_1008664617624652_5567670583764269577_n.webp",
+      "summary": "Burn Circles is a new vision of the old school Tetris game."
     }
   },
   "t-6564711": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Bullet Master Run",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859038/75245817_480292598067241_2373919214582948880_n.webp",
+      "summary": "It's time to get the guns out!\n\nDo you like action spy movies? \nThen challenge yourself in an epic Bullet Master Run game! Here you must prove that you are the best spy of all! \nYou are attacked by a crowd of enemies, \neliminate them one by one but take care to not shoot the hostages! \n\nFuture Plans:\nWe have an ambitious roadmap ahead to bring even more features and content to Bullet Master Run. Here’s a sneak peek at what you can expect in future updates:\n\n*NEW GAME MODES: Additional game modes and..."
     }
   },
   "t-6549518": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Brite Light",
+      "coverUrl": "https://cdn.sidequestvr.com/file/342365/1440x1440.png",
+      "summary": "Evoke nostalgia and create wonderful works of art with Bright Light. Brite Light is a Zen game from the makers of Zen Monkeys.  Clear your mind, breath and relax with Brite Light."
     }
   },
   "t-6528713": {
@@ -18450,6 +18882,12 @@
   "t-6637505": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Arcane Horizon",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857340/491821696_1386991699708022_2202023837270501192_n.webp",
+      "summary": "Step into Arcane Horizon, an immersive Open World Action RPG and explore a world teeming with adventure and magic."
     }
   },
   "t-6526089": {
@@ -18586,6 +19024,12 @@
   "t-6682380": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Virtual Kingdoms",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2856289/38974539_1242578616990751_8605598095448525035_n.webp",
+      "summary": "Immerse yourself in the heat of battle.\n\nExperience the thrill of real-time strategy in a fully immersive virtual reality environment. Choose from a variety of maps, each with its own unique terrain and challenges. Select your opponents and prepare for an epic clash.\n\nCommand Your Army from the Front Lines.\n\nGather resources, build crucial structures, and train powerful units to dominate the battlefield. With intuitive VR controls, you'll feel like a true military commander, directing your forces with..."
     }
   },
   "t-6677819": {
@@ -18611,10 +19055,16 @@
   "t-6667648": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6666311": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -18641,6 +19091,12 @@
   "t-6653464": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Wack-Ammo",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859676/38982625_543976704630014_1894828807535422053_n.webp",
+      "summary": "You are armed with a Wack-A-Mole game and a gun to eliminate your targets in each new gallery.  The trick is, you must keep playing Wack-A-Mole to keep your gun loaded."
     }
   },
   "t-6495323": {
@@ -18702,6 +19158,12 @@
   "t-6623024": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "THE LOCK: Mixed Reality Puzzle Adventure",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858021/473392010_1306384330407104_949385472265050638_n.webp",
+      "summary": "THE LOCK is a mixed reality puzzle adventure featuring brain-teasing lock puzzles that can be deciphered through magical locomotion and spatial teleportation. In the mysterious world of THE LOCK you will find yourself immersed with:"
     }
   },
   "t-6648828": {
@@ -18769,6 +19231,12 @@
   "t-6586011": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Snapstick",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2860242/38982612_1133765751455849_7721650422982843476_n.webp",
+      "summary": "Snapstick is a perfectly normal puzzle game about connecting things together. It's perfect for normal people. Okay? Okay. Don't worry about it."
     }
   },
   "t-6606306": {
@@ -18832,6 +19300,12 @@
   "t-6506879": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Call the Wizards",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858369/86601735_836264191975987_3423722185187146119_n.webp",
+      "summary": "Tower defense with elemental wizards. Summon wizards with gem magic and defend against goblins, skeletons, and more! Will you find the path to ultimate power and eternal glory?"
     }
   },
   "t-6579243": {
@@ -18941,11 +19415,20 @@
   "t-6548254": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6545733": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "SchoolMaster",
+      "coverUrl": "https://cdn.sidequestvr.com/file/535713/38982518_290154863536797_4805341514903546467_n.jpg",
+      "summary": "Funny brawl game with random card-drawing gameplay mode. At the beginning of the game, you will spawn as a child,you need to collect EXP coins within the map, once collected enough EXP coins,then you can pick up weapons and skills to upgrade!"
     }
   },
   "t-6543919": {
@@ -18998,6 +19481,12 @@
   "t-6515520": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Tavern Tales: Tabletop Adventures",
+      "coverUrl": "https://cdn.sidequestvr.com/file/287749/redditpost.jpg",
+      "summary": "Tabletop RPGs Made Awesome!"
     }
   },
   "t-6530451": {
@@ -19022,6 +19511,12 @@
   "t-6512929": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Reflex Punk",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858664/38982612_1559004931400952_4999595989028094740_n.webp",
+      "summary": "💪 With every dodge and weave, you'll feel your reflexes sharpening while you work up a sweat and burn calories. Track your progress, challenge friends, and dominate the leaderboards as you become the ultimate reflex champion."
     }
   },
   "t-6511171": {
@@ -19046,6 +19541,9 @@
   },
   "t-6465508": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -19133,6 +19631,12 @@
   "t-6577504": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Eyeliens & Heroes",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2860199/38982640_2470369466434772_4445672997905969830_n.webp",
+      "summary": "In an unspecified future, the cute and bored aliens decide to enjoy their time in the most ancient game ever: the fight!"
     }
   },
   "t-6574825": {
@@ -19228,6 +19732,12 @@
   "t-6697357": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Disc Benders: Ace Run 🥏🥏",
+      "coverUrl": "https://cdn.sidequestvr.com/file/126988/discbenders_coverart_tagline_16-9jpg.jpg",
+      "summary": "The ultimate Disc Golf simulator 平 Fail at throwing a disc into a basket"
     }
   },
   "t-6697359": {
@@ -19275,6 +19785,12 @@
   "t-6587561": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Does It Stack?",
+      "coverUrl": "https://cdn.sidequestvr.com/file/633952/dis_keyart_v3_3840_2160-2.png",
+      "summary": "Get creative in Does It Stack? — a physics-based VR puzzle game with an explosive twist! Craft increasingly absurd towers that joyfully defy the laws of physics using a treasure trove of wonky stuff."
     }
   },
   "t-6512076": {
@@ -19387,6 +19903,12 @@
   "t-6553154": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Court Time Tennis",
+      "coverUrl": "https://cdn.sidequestvr.com/file/365063/hero_wide.png",
+      "summary": "Online tennis with mixed reality modes, practice drills, and tunable physics"
     }
   },
   "t-6538464": {
@@ -19451,11 +19973,23 @@
   "t-6465752": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Buster Bots",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858238/38982675_1029676798274123_6297510661578030850_n.webp",
+      "summary": "Welcome to 'Buster Bots'—where Creativity meets Combat in mixed reality!"
     }
   },
   "t-6477619": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Cactus Cowboy - Emilios Adventure",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858341/75462205_1563782410683959_6932024469150070082_n.webp",
+      "summary": "The AR spinoff Cactus Cowboy mini game featuring Emilio in his very own Quest 2 Passthrough enabled adventure fighting the bugs in your home."
     }
   },
   "t-6685063": {
@@ -19524,6 +20058,12 @@
   "t-6496437": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Badminton Battle",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858837/39003241_1235660224133375_3529355128349400429_n.webp",
+      "summary": "Badminton Battle isn’t just a game—it’s an immersive shuttlecock showdown powered by cutting-edge VR and MR tech."
     }
   },
   "t-6575911": {
@@ -19548,6 +20088,9 @@
   },
   "t-6459823": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -19598,6 +20141,9 @@
   },
   "t-6690117": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -19687,11 +20233,23 @@
   "t-6686925": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Trivia Monsters",
+      "coverUrl": "https://cdn.sidequestvr.com/file/1554644/meta-trivia-monsters-landscape-cover-art-2560-x-1440-px-1.png",
+      "summary": "A trivia based VR battle game where players battle their monsters against others."
     }
   },
   "t-6687022": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "51 Aliens TV",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859911/38974537_333803105290534_2292813833531525164_n.webp",
+      "summary": "/// Jan 2022 - V5.1: MAJOR UI UPDATE + 3 NEW EXPERIENCES"
     }
   },
   "t-6566663": {
@@ -19739,6 +20297,12 @@
   "t-6685829": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "VR Club Live: Tripica",
+      "coverUrl": "https://cdn.sidequestvr.com/file/1335761/sidequest-listing-v1.png",
+      "summary": "Ultimate clubbing experience - awesome place with great music and environment effects."
     }
   },
   "t-6566664": {
@@ -19786,10 +20350,19 @@
   "t-6481175": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Play Eleven: Ultimate Soccer",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858079/473391731_1801674290628197_9089204346460048534_n.webp",
+      "summary": "Experience the groundbreaking thrill of soccer (football) in virtual reality! No internet connection required."
     }
   },
   "t-6571532": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -19800,6 +20373,9 @@
   },
   "t-6664588": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -19826,6 +20402,12 @@
   "t-6570554": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Volleggball",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859596/39031489_827459429337994_7170894236114491165_n.webp",
+      "summary": "🔥🏐🥚 Spike before you get cooked ! 🥚🏐🔥\n\nGet ready to crack up with Volleggball, the egg-citing volleyball game that'll have you jump for victory! \n\nThis yolk-tastic multiplayer experience is no chicken feed – it's a shell-shocking adventure that'll keep you coming back for more!\n\n{\"height\":1440,\"type\":\"image\",\"width\":2560}\n\n🐣 Scramble with your friends🐣 \n\nJump into open lobbies and get cracking with players from around the globe!\n\n👐 Sunny-side up gameplay 👐\n\nChoose between 1vs1 or 2vs2 matches..."
     }
   },
   "t-6660861": {
@@ -19835,6 +20417,9 @@
   },
   "t-6660855": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -19894,6 +20479,9 @@
   "t-6651809": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6650472": {
@@ -19904,6 +20492,12 @@
   "t-6245422": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Vertical-EscapeRoom",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2860067/38974593_530337365200392_2983483464573185556_n.webp",
+      "summary": "Vertical EscapeRoom is a VR tech demo with state-of-the-art grab and manipulation mechanics as well as an avatar. All powered by UltimateXR. You use the elevator to move from level to level, solve tasks and unlock the next level. VR newcomers are introduced to the mechanics bit by bit and experience what the virtual world has to offer."
     }
   },
   "t-6552796": {
@@ -19955,11 +20549,20 @@
   "t-6637854": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6637844": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Summer Games",
+      "coverUrl": "https://cdn.sidequestvr.com/file/646451/2560_1440_pikaso_texttoimage_adorable-cartoon-style-summer-games-text-logo-with-1.png",
+      "summary": "Experience the ultimate virtual sports event with Summer Games on Oculus!"
     }
   },
   "t-6637470": {
@@ -19969,6 +20572,9 @@
   },
   "t-6637593": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -20183,6 +20789,12 @@
   "t-6533104": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Tank Arena: Ultimate League",
+      "coverUrl": "https://cdn.sidequestvr.com/file/626294/39035376_769770868259147_2544197589029691861_n.png",
+      "summary": "Tank Arena: Ultimate League** is **Sports-themed Multiplayer Tank Team Fight** game."
     }
   },
   "t-6612984": {
@@ -20209,11 +20821,23 @@
   "t-6603188": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "XR ULTRA PHYSICS SANDBOX 2: BATTLE MAYHEM",
+      "coverUrl": "https://cdn.sidequestvr.com/file/1419048/xr_ultra_physics_sandbox_2-2025-cover.png",
+      "summary": "Over 200 AI bots, 7 destructible maps, and 165 weapons! XR Ultra Physics Sandbox 2: Battle Mayhem delivers brutal physics-driven VR combat with ragdolls, explosions, and intense bot fights. Built for Quest 2 , 3 and Pro."
     }
   },
   "t-6590919": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Spinball: 360 Tennis",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858586/75280177_498872976306188_954580951751833915_n.webp",
+      "summary": "🥎 Welcome to Spinball: The New 360 MR Tennis Experience"
     }
   },
   "t-6585678": {
@@ -20280,6 +20904,12 @@
   "t-6444561": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Pick-up League Hockey",
+      "coverUrl": "https://cdn.sidequestvr.com/file/17752/Pick-up-League-Logo-icon.png",
+      "summary": "Pick-up League Hockey is a 3 vs 3 player multiplayer hockey simulator with realistic skating physics and a full size rink."
     }
   },
   "t-6593610": {
@@ -20327,10 +20957,16 @@
   "t-6580450": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6533102": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -20377,6 +21013,12 @@
   "t-6585644": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Supershop Simulator",
+      "coverUrl": "https://cdn.sidequestvr.com/file/784536/sqw.png",
+      "summary": "Step into Supershop Simulator, the immersive VR experience that puts you in charge of your very own supermarket on Meta Quest! Start with a modest shop and grow it into a bustling retail paradise."
     }
   },
   "t-6533895": {
@@ -20459,6 +21101,12 @@
   "t-6577833": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Super InVRaders Turbo | Early Access",
+      "coverUrl": "https://cdn.sidequestvr.com/file/354663/inv_banner_1440square.png",
+      "summary": "Get ready to experience a new level of fitness with our virtual reality game! In this game, you will face off against invaders who are threatening to destroy the earth. But don't worry, you won't just be fighting them with your strength - you'll also need to hit in the rhythm to land your attacks! Get your heart pumping and your muscles moving as you take on wave after wave of enemies, all while saving the planet. It's time to show off your fitness skills and become the hero the world needs!"
     }
   },
   "t-6576319": {
@@ -20497,11 +21145,23 @@
   "t-6569804": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Squadron One",
+      "coverUrl": "https://cdn.sidequestvr.com/file/198828/test2.png",
+      "summary": "Multiplayer arcade space dogfighting"
     }
   },
   "t-6569213": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Swivel",
+      "coverUrl": "https://cdn.sidequestvr.com/file/580166/swivel-sidequest_coverlandscape.webp",
+      "summary": "Get Ready to Spin & Move!"
     }
   },
   "t-6462240": {
@@ -20533,6 +21193,9 @@
   },
   "t-6565450": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -20614,6 +21277,9 @@
   "t-6553545": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6553750": {
@@ -20636,6 +21302,9 @@
   },
   "t-6552664": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -20660,6 +21329,9 @@
   },
   "t-6550843": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -20769,6 +21441,12 @@
   "t-6523945": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Wood Blocks VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/553955/covertart2560x1440.png",
+      "summary": "Wood blocks build game"
     }
   },
   "t-6445906": {
@@ -20800,6 +21478,12 @@
   "t-6517506": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Saber City",
+      "coverUrl": "https://cdn.sidequestvr.com/file/281360/saber_city_sidequestthumbnail5.png",
+      "summary": "Saber City is a Passthrough Mixed Reality Dueling Game for Meta Quest and iPhone"
     }
   },
   "t-6465754": {
@@ -20821,6 +21505,12 @@
   "t-6518712": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Wonderglade",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858948/75462965_2619158125003729_5013728986550161518_n.webp",
+      "summary": "Wonderglade magically teleports you to an ever-growing theme park where you can enjoy carnival-themed classic games and totally new experiences with friends and family like never before."
     }
   },
   "t-6461336": {
@@ -20875,6 +21565,12 @@
   "t-6582885": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Bullet Trail",
+      "coverUrl": "https://cdn.sidequestvr.com/file/556968/squarecover.png",
+      "summary": "Bullet Trail is a brutal free-play shooter whose main feature is gore."
     }
   },
   "t-6562270": {
@@ -20905,6 +21601,9 @@
   "t-6445894": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6278610": {
@@ -20927,6 +21626,9 @@
   },
   "t-6637902": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -21121,11 +21823,20 @@
   "t-6593612": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6660865": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Asphalt Fury",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2322406/meta11.png",
+      "summary": "Prepare for the ultimate adrenaline rush with Asphalt Fury, a high-speed racing game built for Meta Quest. Immerse yourself in neon-lit tracks, blazing trails, and intense challenges. Customise your cars, conquer tight corners, and rise to the top. With stunning visuals and tight controls, Asphalt Fury delivers the definitive VR racing thrill."
     }
   },
   "t-6567001": {
@@ -21149,16 +21860,34 @@
   "t-6593604": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "AirRacer",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859651/75307245_1162616671007244_4102190407444668569_n.webp",
+      "summary": "Do you have what it takes to pilot a hovercraft going at top speed? Then the high-risk sport of Air Racing is for you!"
     }
   },
   "t-6589007": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Airspace Defender",
+      "coverUrl": "https://cdn.sidequestvr.com/file/1713418/glitch_logo-landscape-v4-final-ns-with-awards.png",
+      "summary": "Airspace Defender is a 3D tabletop arcade game in mixed reality. Manage your city's defenses and thwart enemy attacks with carefully timed retaliatory strikes!"
     }
   },
   "t-6547462": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Shooting Practice",
+      "coverUrl": "https://cdn.sidequestvr.com/file/489250/sq4.jpg",
+      "summary": "Race with challenging bots or create tournaments with the local multiplayer option and increase the fun!"
     }
   },
   "t-6507614": {
@@ -21182,10 +21911,19 @@
   "t-6553736": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "The Haunted APK",
+      "coverUrl": "https://cdn.sidequestvr.com/file/296682/ca1x1.png",
+      "summary": "A retro inspired VR experience anthology created by award winning VR developer and artist, Justin \"Tab\" Rosete"
     }
   },
   "t-6674212": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -21212,6 +21950,12 @@
   "t-6452662": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Till Tomorrow",
+      "coverUrl": "https://cdn.sidequestvr.com/file/661671/landscapem.png",
+      "summary": "When rescue doesn't seem possible, will you be able to thrive on the islands？"
     }
   },
   "t-6672487": {
@@ -21281,6 +22025,9 @@
   "t-6651807": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6530841": {
@@ -21324,6 +22071,9 @@
   },
   "t-6637607": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -21374,11 +22124,23 @@
   "t-6559390": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Smash Room VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/524354/copy-of-icon-24.png",
+      "summary": "Unleash your inner demon in the new rage room: Smash Room VR!"
     }
   },
   "t-6608352": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Zombomber!",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859761/39035326_509049864237622_5090715370962775011_n.webp",
+      "summary": "Throw bombs at differrent zombies in cartoon-styled adventure. The more you eliminate the harder it gets! Experience the forrest filled with deadly zombies. Learn how to overcome zombies using differrent VR gaming mechanics. From day till late night..."
     }
   },
   "t-6538801": {
@@ -21566,6 +22328,12 @@
   "t-6575908": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "The Cursed Pharaoh",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859137/39031427_5126266230762885_6486566524748180164_n.webp",
+      "summary": "Survive the cursed army of the Pharaoh that has laid a dark curse upon his dimension. Fight the enemies using a variety of weapons and find a way back to your portal to get home. Fight all enemies you see or use stealth. Experience a world never before seen in VR and start your journey today."
     }
   },
   "t-6577775": {
@@ -21639,6 +22407,12 @@
   "t-6558984": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Color Connect - VR Puzzle Game",
+      "coverUrl": "https://cdn.sidequestvr.com/file/360089/main-logo-hands-lighter-other-final.png",
+      "summary": "Color Connect is a fun VR puzzle game with an immersive environment and a relaxing ambient playlist to suit. Lose yourself in space with over 70+ challenging levels, putting your gray matter to the test. It’s simple to learn but challenging to master!"
     }
   },
   "t-6477885": {
@@ -21745,11 +22519,23 @@
   "t-6530335": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Virtual Stereoscope",
+      "coverUrl": "https://cdn.sidequestvr.com/file/581925/trailerthumbnail.png",
+      "summary": "Step back in time and immerse yourself in a unique blend of history and technology with our groundbreaking app that brings Victorian stereoscopic photographs to life."
     }
   },
   "t-6531583": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Control Tower VR",
+      "coverUrl": "https://cdn.sidequestvr.com/file/179764/controltowervricon.jpg",
+      "summary": "How many aircraft can YOU land?"
     }
   },
   "t-6521595": {
@@ -21780,16 +22566,34 @@
   "t-6494843": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Coding Blocks",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858331/473391777_627462293150342_3955635451330658607_n.webp",
+      "summary": "Unleash your inner coder\n\nEmbark on a charming adventure with Foxy, a clever fox who needs your help navigating a world of tricky puzzles! \n\nFamily Fun:  Start with easy levels that teach the basics, perfect for solo play or family bonding. \n\nThe Challenge:  Guide Foxy through 50+ levels of increasing difficulty by strategically placing code blocks to collect coins. \n\nBecome a Master Coder:  Unlock a variety of blocks like Move, Turn, Grab, Procedure and Loop to solve puzzles like a pro! \n\nMore Than..."
     }
   },
   "t-6485833": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "SkyDome",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858648/38974782_923639828982589_5715182631807281027_n.webp",
+      "summary": "Transform your room into a wonderland with Sky Dome. 🌌"
     }
   },
   "t-6495302": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Skeeball Challenge",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858665/473396860_1146364773773280_7013777487024026110_n.webp",
+      "summary": "This game includes 3 skee-ball machines to choose from. There is a classic skee-ball game, a carnival ducks themed variation where you roll the ball to knock down wooden ducks, and a futuristic themed variation where the goal is to get each ball as close to the center of the target as possible without hitting any of the previous balls."
     }
   },
   "t-6512930": {
@@ -21816,6 +22620,12 @@
   "t-6489593": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Vinyl Reality Lite",
+      "coverUrl": "https://cdn.sidequestvr.com/file/130997/thumbnail-2png.png",
+      "summary": "Master the art of DJing in VR! Learn how to mix tracks like a pro using two accurately recreated vinyl turntables and a fully-featured DJ mixer with intuitive controls."
     }
   },
   "t-6487672": {
@@ -21851,6 +22661,12 @@
   "t-6487300": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Sommad: Impossible Spaces",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858965/38974811_1654971264986150_6122025181517657629_n.webp",
+      "summary": "Sommad gets you on an adventure in a self-overlapping VR maze. The game has two modes, Action and Puzzle mode. Walk freely and challenge your skills fighting enemies and solving puzzles!"
     }
   },
   "t-6487670": {
@@ -22052,15 +22868,30 @@
   "t-6468810": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Char Horror Story",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859168/39031363_708278550948990_3046471274243337691_n.webp",
+      "summary": "You'll explore every corner of this haunted house, solving puzzles while facing terrifying surprises along the way. The realistic VR experience makes it feel like you're really there, surrounded by the chilling environment."
     }
   },
   "t-6465761": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "CleanSheet Soccer",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2859793/39036652_1059606638697852_2274808278133514914_n.webp",
+      "summary": "Become a pro goalkeeper using the best VR soccer game on Meta Quest! You can improve your soccer skills in three different ways:"
     }
   },
   "t-6452789": {
     "steam": {
+      "found": false
+    },
+    "sidequest": {
       "found": false
     }
   },
@@ -22143,11 +22974,20 @@
   "t-6446458": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6444574": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "BIG BALLERS '26",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857826/491831276_829031219965875_1796756565830712911_n.webp",
+      "summary": "🏆 The #1 fully multiplayer all-in-one VR Sports Game."
     }
   },
   "t-6372406": {
@@ -22257,6 +23097,9 @@
   "t-6260759": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": false
     }
   },
   "t-6249021": {
@@ -22286,6 +23129,12 @@
   "t-6206034": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Rezzil Player: Sports Training",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2857437/473391777_1787991052034365_4296786790454102477_n.webp",
+      "summary": "Unleash your inner champion with Rezzil Player, the ultimate in VR home sports! Boasting 160+ adrenaline-pumping levels and 40 high-octane sports gear items, it's the undisputed king of sports apps!"
     }
   },
   "t-6248246": {
@@ -22330,6 +23179,12 @@
   "t-6167995": {
     "steam": {
       "found": false
+    },
+    "sidequest": {
+      "found": true,
+      "name": "Dear Angelica",
+      "coverUrl": "https://cdn.sidequestvr.com/file/2858461/38982529_770682426676249_6748647099631403008_n.webp",
+      "summary": "From Emmy Award winning Oculus Story Studio comes Dear Angelica, a journey through the magical and dreamlike ways we remember our loved ones. Entirely painted by hand inside of VR, Dear Angelica plays out in a series of memories that unfold around you. An immersive, illustrative short story starring Geena Davis and Mae..."
     }
   },
   "t-6169094": {
